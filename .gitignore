@@ -1,0 +1,38 @@
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+backend/db.sqlite3
+backend/.cache/
+.pytest_cache/
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# Fonts you license yourself (see README > Fonts)
+apps/web/public/fonts/*.otf
+apps/web/public/fonts/*.ttf
+apps/web/public/fonts/*.woff*
+apps/mobile/assets/fonts/*.otf
+apps/mobile/assets/fonts/*.ttf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/

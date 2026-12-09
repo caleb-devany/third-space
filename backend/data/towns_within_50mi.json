@@ -1,0 +1,4136 @@
+[
+ {
+  "name": "East Boston",
+  "state": "MA",
+  "lat": 42.35,
+  "lng": -71.06,
+  "miles": 0.7,
+  "zips": [
+   "02228"
+  ]
+ },
+ {
+  "name": "Boston",
+  "state": "MA",
+  "lat": 42.3519,
+  "lng": -71.0401,
+  "miles": 1.1,
+  "zips": [
+   "02108",
+   "02109",
+   "02110",
+   "02111",
+   "02112",
+   "02113",
+   "02114",
+   "02115",
+   "02116",
+   "02117",
+   "02118",
+   "02123",
+   "02127",
+   "02128",
+   "02133",
+   "02163",
+   "02196",
+   "02199",
+   "02201",
+   "02203",
+   "02204",
+   "02205",
+   "02206",
+   "02210",
+   "02211",
+   "02212",
+   "02215",
+   "02216",
+   "02217",
+   "02222",
+   "02241",
+   "02266",
+   "02283",
+   "02284",
+   "02293",
+   "02295",
+   "02297",
+   "02298"
+  ]
+ },
+ {
+  "name": "Charlestown",
+  "state": "MA",
+  "lat": 42.3778,
+  "lng": -71.0627,
+  "miles": 1.2,
+  "zips": [
+   "02129"
+  ]
+ },
+ {
+  "name": "Cambridge",
+  "state": "MA",
+  "lat": 42.3715,
+  "lng": -71.1051,
+  "miles": 2.5,
+  "zips": [
+   "02138",
+   "02139",
+   "02140",
+   "02141",
+   "02142",
+   "02238",
+   "02239"
+  ]
+ },
+ {
+  "name": "Roxbury Crossing",
+  "state": "MA",
+  "lat": 42.3307,
+  "lng": -71.0912,
+  "miles": 2.6,
+  "zips": [
+   "02120"
+  ]
+ },
+ {
+  "name": "Chelsea",
+  "state": "MA",
+  "lat": 42.3963,
+  "lng": -71.0325,
+  "miles": 2.8,
+  "zips": [
+   "02150"
+  ]
+ },
+ {
+  "name": "Roxbury",
+  "state": "MA",
+  "lat": 42.3251,
+  "lng": -71.0953,
+  "miles": 3.1,
+  "zips": [
+   "02119"
+  ]
+ },
+ {
+  "name": "Somerville",
+  "state": "MA",
+  "lat": 42.3913,
+  "lng": -71.1059,
+  "miles": 3.2,
+  "zips": [
+   "02143",
+   "02144",
+   "02145"
+  ]
+ },
+ {
+  "name": "Brookline Village",
+  "state": "MA",
+  "lat": 42.3329,
+  "lng": -71.1162,
+  "miles": 3.5,
+  "zips": [
+   "02447"
+  ]
+ },
+ {
+  "name": "Everett",
+  "state": "MA",
+  "lat": 42.4112,
+  "lng": -71.0514,
+  "miles": 3.6,
+  "zips": [
+   "02149"
+  ]
+ },
+ {
+  "name": "Allston",
+  "state": "MA",
+  "lat": 42.3535,
+  "lng": -71.1329,
+  "miles": 3.8,
+  "zips": [
+   "02134"
+  ]
+ },
+ {
+  "name": "Brookline",
+  "state": "MA",
+  "lat": 42.3345,
+  "lng": -71.1286,
+  "miles": 4,
+  "zips": [
+   "02445",
+   "02446"
+  ]
+ },
+ {
+  "name": "Winthrop",
+  "state": "MA",
+  "lat": 42.3763,
+  "lng": -70.98,
+  "miles": 4.2,
+  "zips": [
+   "02152"
+  ]
+ },
+ {
+  "name": "Jamaica Plain",
+  "state": "MA",
+  "lat": 42.3126,
+  "lng": -71.1115,
+  "miles": 4.2,
+  "zips": [
+   "02130"
+  ]
+ },
+ {
+  "name": "Dorchester",
+  "state": "MA",
+  "lat": 42.2973,
+  "lng": -71.0745,
+  "miles": 4.4,
+  "zips": [
+   "02121",
+   "02122",
+   "02125"
+  ]
+ },
+ {
+  "name": "Revere",
+  "state": "MA",
+  "lat": 42.4138,
+  "lng": -71.0052,
+  "miles": 4.6,
+  "zips": [
+   "02151"
+  ]
+ },
+ {
+  "name": "Medford",
+  "state": "MA",
+  "lat": 42.4179,
+  "lng": -71.1075,
+  "miles": 4.7,
+  "zips": [
+   "02153",
+   "02155"
+  ]
+ },
+ {
+  "name": "Malden",
+  "state": "MA",
+  "lat": 42.4291,
+  "lng": -71.0605,
+  "miles": 4.8,
+  "zips": [
+   "02148"
+  ]
+ },
+ {
+  "name": "Dorchester Center",
+  "state": "MA",
+  "lat": 42.2918,
+  "lng": -71.0717,
+  "miles": 4.8,
+  "zips": [
+   "02124"
+  ]
+ },
+ {
+  "name": "Brighton",
+  "state": "MA",
+  "lat": 42.3478,
+  "lng": -71.1566,
+  "miles": 5.1,
+  "zips": [
+   "02135"
+  ]
+ },
+ {
+  "name": "West Medford",
+  "state": "MA",
+  "lat": 42.4223,
+  "lng": -71.1328,
+  "miles": 5.7,
+  "zips": [
+   "02156"
+  ]
+ },
+ {
+  "name": "Chestnut Hill",
+  "state": "MA",
+  "lat": 42.3164,
+  "lng": -71.1612,
+  "miles": 6,
+  "zips": [
+   "02467"
+  ]
+ },
+ {
+  "name": "Mattapan",
+  "state": "MA",
+  "lat": 42.2739,
+  "lng": -71.0939,
+  "miles": 6.2,
+  "zips": [
+   "02126"
+  ]
+ },
+ {
+  "name": "Watertown",
+  "state": "MA",
+  "lat": 42.3706,
+  "lng": -71.181,
+  "miles": 6.3,
+  "zips": [
+   "02471",
+   "02472",
+   "02477"
+  ]
+ },
+ {
+  "name": "Roslindale",
+  "state": "MA",
+  "lat": 42.2836,
+  "lng": -71.1295,
+  "miles": 6.4,
+  "zips": [
+   "02131"
+  ]
+ },
+ {
+  "name": "Milton Village",
+  "state": "MA",
+  "lat": 42.2668,
+  "lng": -71.0717,
+  "miles": 6.5,
+  "zips": [
+   "02187"
+  ]
+ },
+ {
+  "name": "Belmont",
+  "state": "MA",
+  "lat": 42.3959,
+  "lng": -71.1787,
+  "miles": 6.6,
+  "zips": [
+   "02478"
+  ]
+ },
+ {
+  "name": "Waverley",
+  "state": "MA",
+  "lat": 42.3876,
+  "lng": -71.1828,
+  "miles": 6.6,
+  "zips": [
+   "02479"
+  ]
+ },
+ {
+  "name": "Newton",
+  "state": "MA",
+  "lat": 42.3528,
+  "lng": -71.1875,
+  "miles": 6.6,
+  "zips": [
+   "02458"
+  ]
+ },
+ {
+  "name": "Newton Center",
+  "state": "MA",
+  "lat": 42.3341,
+  "lng": -71.1833,
+  "miles": 6.6,
+  "zips": [
+   "02459"
+  ]
+ },
+ {
+  "name": "Arlington",
+  "state": "MA",
+  "lat": 42.4182,
+  "lng": -71.1659,
+  "miles": 6.8,
+  "zips": [
+   "02474",
+   "02476"
+  ]
+ },
+ {
+  "name": "Melrose",
+  "state": "MA",
+  "lat": 42.4581,
+  "lng": -71.0632,
+  "miles": 6.8,
+  "zips": [
+   "02176"
+  ]
+ },
+ {
+  "name": "Quincy",
+  "state": "MA",
+  "lat": 42.2629,
+  "lng": -71.0107,
+  "miles": 7.2,
+  "zips": [
+   "02169",
+   "02170",
+   "02171",
+   "02269"
+  ]
+ },
+ {
+  "name": "Nonantum",
+  "state": "MA",
+  "lat": 42.3626,
+  "lng": -71.2023,
+  "miles": 7.3,
+  "zips": [
+   "02495"
+  ]
+ },
+ {
+  "name": "Milton",
+  "state": "MA",
+  "lat": 42.2537,
+  "lng": -71.0771,
+  "miles": 7.4,
+  "zips": [
+   "02186"
+  ]
+ },
+ {
+  "name": "North Waltham",
+  "state": "MA",
+  "lat": 42.3621,
+  "lng": -71.2055,
+  "miles": 7.5,
+  "zips": [
+   "02455"
+  ]
+ },
+ {
+  "name": "Arlington Heights",
+  "state": "MA",
+  "lat": 42.4204,
+  "lng": -71.1801,
+  "miles": 7.5,
+  "zips": [
+   "02475"
+  ]
+ },
+ {
+  "name": "Saugus",
+  "state": "MA",
+  "lat": 42.4633,
+  "lng": -71.0111,
+  "miles": 7.5,
+  "zips": [
+   "01906"
+  ]
+ },
+ {
+  "name": "West Roxbury",
+  "state": "MA",
+  "lat": 42.2787,
+  "lng": -71.1589,
+  "miles": 7.6,
+  "zips": [
+   "02132"
+  ]
+ },
+ {
+  "name": "Newtonville",
+  "state": "MA",
+  "lat": 42.352,
+  "lng": -71.2084,
+  "miles": 7.7,
+  "zips": [
+   "02460"
+  ]
+ },
+ {
+  "name": "Winchester",
+  "state": "MA",
+  "lat": 42.453,
+  "lng": -71.1441,
+  "miles": 7.8,
+  "zips": [
+   "01890"
+  ]
+ },
+ {
+  "name": "Hyde Park",
+  "state": "MA",
+  "lat": 42.254,
+  "lng": -71.1261,
+  "miles": 8.1,
+  "zips": [
+   "02136"
+  ]
+ },
+ {
+  "name": "Nahant",
+  "state": "MA",
+  "lat": 42.4261,
+  "lng": -70.9277,
+  "miles": 8.1,
+  "zips": [
+   "01908"
+  ]
+ },
+ {
+  "name": "Newton Highlands",
+  "state": "MA",
+  "lat": 42.3168,
+  "lng": -71.2084,
+  "miles": 8.2,
+  "zips": [
+   "02461"
+  ]
+ },
+ {
+  "name": "West Newton",
+  "state": "MA",
+  "lat": 42.3492,
+  "lng": -71.2267,
+  "miles": 8.6,
+  "zips": [
+   "02465"
+  ]
+ },
+ {
+  "name": "Stoneham",
+  "state": "MA",
+  "lat": 42.4828,
+  "lng": -71.0978,
+  "miles": 8.7,
+  "zips": [
+   "02180"
+  ]
+ },
+ {
+  "name": "Newton Upper Falls",
+  "state": "MA",
+  "lat": 42.3129,
+  "lng": -71.2195,
+  "miles": 8.8,
+  "zips": [
+   "02464"
+  ]
+ },
+ {
+  "name": "Waban",
+  "state": "MA",
+  "lat": 42.3271,
+  "lng": -71.2315,
+  "miles": 9.1,
+  "zips": [
+   "02468"
+  ]
+ },
+ {
+  "name": "Waltham",
+  "state": "MA",
+  "lat": 42.3787,
+  "lng": -71.2363,
+  "miles": 9.1,
+  "zips": [
+   "02451",
+   "02452",
+   "02453",
+   "02454"
+  ]
+ },
+ {
+  "name": "Lynn",
+  "state": "MA",
+  "lat": 42.4685,
+  "lng": -70.9584,
+  "miles": 9.1,
+  "zips": [
+   "01901",
+   "01902",
+   "01903",
+   "01904",
+   "01905",
+   "01910"
+  ]
+ },
+ {
+  "name": "Readville",
+  "state": "MA",
+  "lat": 42.2404,
+  "lng": -71.137,
+  "miles": 9.2,
+  "zips": [
+   "02137"
+  ]
+ },
+ {
+  "name": "Woburn",
+  "state": "MA",
+  "lat": 42.4835,
+  "lng": -71.1474,
+  "miles": 9.6,
+  "zips": [
+   "01801",
+   "01807",
+   "01808",
+   "01813",
+   "01815",
+   "01888"
+  ]
+ },
+ {
+  "name": "Auburndale",
+  "state": "MA",
+  "lat": 42.3441,
+  "lng": -71.248,
+  "miles": 9.7,
+  "zips": [
+   "02466"
+  ]
+ },
+ {
+  "name": "Wakefield",
+  "state": "MA",
+  "lat": 42.5009,
+  "lng": -71.0685,
+  "miles": 9.7,
+  "zips": [
+   "01880"
+  ]
+ },
+ {
+  "name": "North Weymouth",
+  "state": "MA",
+  "lat": 42.2459,
+  "lng": -70.9467,
+  "miles": 9.8,
+  "zips": [
+   "02191"
+  ]
+ },
+ {
+  "name": "Needham Heights",
+  "state": "MA",
+  "lat": 42.2945,
+  "lng": -71.2328,
+  "miles": 10,
+  "zips": [
+   "02494"
+  ]
+ },
+ {
+  "name": "Lexington",
+  "state": "MA",
+  "lat": 42.4494,
+  "lng": -71.2216,
+  "miles": 10.3,
+  "zips": [
+   "02420",
+   "02421"
+  ]
+ },
+ {
+  "name": "Newton Lower Falls",
+  "state": "MA",
+  "lat": 42.3299,
+  "lng": -71.2562,
+  "miles": 10.3,
+  "zips": [
+   "02462"
+  ]
+ },
+ {
+  "name": "Hull",
+  "state": "MA",
+  "lat": 42.2853,
+  "lng": -70.8754,
+  "miles": 10.7,
+  "zips": [
+   "02045"
+  ]
+ },
+ {
+  "name": "Dedham",
+  "state": "MA",
+  "lat": 42.2118,
+  "lng": -71.1265,
+  "miles": 10.8,
+  "zips": [
+   "02026",
+   "02027"
+  ]
+ },
+ {
+  "name": "Swampscott",
+  "state": "MA",
+  "lat": 42.4746,
+  "lng": -70.9098,
+  "miles": 11,
+  "zips": [
+   "01907"
+  ]
+ },
+ {
+  "name": "Babson Park",
+  "state": "MA",
+  "lat": 42.2987,
+  "lng": -71.2595,
+  "miles": 11.1,
+  "zips": [
+   "02457"
+  ]
+ },
+ {
+  "name": "Needham",
+  "state": "MA",
+  "lat": 42.2798,
+  "lng": -71.2501,
+  "miles": 11.2,
+  "zips": [
+   "02492"
+  ]
+ },
+ {
+  "name": "Wellesley Hills",
+  "state": "MA",
+  "lat": 42.3106,
+  "lng": -71.2747,
+  "miles": 11.5,
+  "zips": [
+   "02481"
+  ]
+ },
+ {
+  "name": "Braintree",
+  "state": "MA",
+  "lat": 42.1946,
+  "lng": -71.0428,
+  "miles": 11.5,
+  "zips": [
+   "02184",
+   "02185"
+  ]
+ },
+ {
+  "name": "Weymouth",
+  "state": "MA",
+  "lat": 42.2113,
+  "lng": -70.9582,
+  "miles": 11.5,
+  "zips": [
+   "02188"
+  ]
+ },
+ {
+  "name": "Reading",
+  "state": "MA",
+  "lat": 42.528,
+  "lng": -71.109,
+  "miles": 11.9,
+  "zips": [
+   "01867"
+  ]
+ },
+ {
+  "name": "Lynnfield",
+  "state": "MA",
+  "lat": 42.5327,
+  "lng": -71.0339,
+  "miles": 12,
+  "zips": [
+   "01940"
+  ]
+ },
+ {
+  "name": "Weston",
+  "state": "MA",
+  "lat": 42.3589,
+  "lng": -71.3001,
+  "miles": 12.3,
+  "zips": [
+   "02493"
+  ]
+ },
+ {
+  "name": "East Weymouth",
+  "state": "MA",
+  "lat": 42.214,
+  "lng": -70.9203,
+  "miles": 12.3,
+  "zips": [
+   "02189"
+  ]
+ },
+ {
+  "name": "Hingham",
+  "state": "MA",
+  "lat": 42.2331,
+  "lng": -70.8904,
+  "miles": 12.3,
+  "zips": [
+   "02043",
+   "02044"
+  ]
+ },
+ {
+  "name": "Burlington",
+  "state": "MA",
+  "lat": 42.5069,
+  "lng": -71.198,
+  "miles": 12.4,
+  "zips": [
+   "01803",
+   "01805"
+  ]
+ },
+ {
+  "name": "Westwood",
+  "state": "MA",
+  "lat": 42.2148,
+  "lng": -71.2104,
+  "miles": 12.7,
+  "zips": [
+   "02090"
+  ]
+ },
+ {
+  "name": "Randolph",
+  "state": "MA",
+  "lat": 42.1736,
+  "lng": -71.0514,
+  "miles": 12.9,
+  "zips": [
+   "02368"
+  ]
+ },
+ {
+  "name": "Wellesley",
+  "state": "MA",
+  "lat": 42.2945,
+  "lng": -71.2992,
+  "miles": 13.1,
+  "zips": [
+   "02482"
+  ]
+ },
+ {
+  "name": "Hanscom Afb",
+  "state": "MA",
+  "lat": 42.4567,
+  "lng": -71.2795,
+  "miles": 13.1,
+  "zips": [
+   "01731"
+  ]
+ },
+ {
+  "name": "Lincoln",
+  "state": "MA",
+  "lat": 42.4217,
+  "lng": -71.3137,
+  "miles": 13.7,
+  "zips": [
+   "01773"
+  ]
+ },
+ {
+  "name": "Marblehead",
+  "state": "MA",
+  "lat": 42.4984,
+  "lng": -70.8653,
+  "miles": 13.7,
+  "zips": [
+   "01945"
+  ]
+ },
+ {
+  "name": "South Weymouth",
+  "state": "MA",
+  "lat": 42.1751,
+  "lng": -70.9495,
+  "miles": 14,
+  "zips": [
+   "02190"
+  ]
+ },
+ {
+  "name": "Bedford",
+  "state": "MA",
+  "lat": 42.4843,
+  "lng": -71.2768,
+  "miles": 14,
+  "zips": [
+   "01730"
+  ]
+ },
+ {
+  "name": "Canton",
+  "state": "MA",
+  "lat": 42.1645,
+  "lng": -71.1355,
+  "miles": 14.1,
+  "zips": [
+   "02021"
+  ]
+ },
+ {
+  "name": "Norwood",
+  "state": "MA",
+  "lat": 42.1868,
+  "lng": -71.2033,
+  "miles": 14.1,
+  "zips": [
+   "02062"
+  ]
+ },
+ {
+  "name": "Dover",
+  "state": "MA",
+  "lat": 42.2362,
+  "lng": -71.2854,
+  "miles": 14.4,
+  "zips": [
+   "02030"
+  ]
+ },
+ {
+  "name": "Pinehurst",
+  "state": "MA",
+  "lat": 42.5293,
+  "lng": -71.2281,
+  "miles": 14.5,
+  "zips": [
+   "01866"
+  ]
+ },
+ {
+  "name": "Wilmington",
+  "state": "MA",
+  "lat": 42.5581,
+  "lng": -71.1723,
+  "miles": 14.9,
+  "zips": [
+   "01887"
+  ]
+ },
+ {
+  "name": "Holbrook",
+  "state": "MA",
+  "lat": 42.1464,
+  "lng": -71.0083,
+  "miles": 15,
+  "zips": [
+   "02343"
+  ]
+ },
+ {
+  "name": "Cohasset",
+  "state": "MA",
+  "lat": 42.2395,
+  "lng": -70.8128,
+  "miles": 15.1,
+  "zips": [
+   "02025"
+  ]
+ },
+ {
+  "name": "North Reading",
+  "state": "MA",
+  "lat": 42.5767,
+  "lng": -71.1021,
+  "miles": 15.1,
+  "zips": [
+   "01864",
+   "01889"
+  ]
+ },
+ {
+  "name": "Wayland",
+  "state": "MA",
+  "lat": 42.3486,
+  "lng": -71.3588,
+  "miles": 15.3,
+  "zips": [
+   "01778"
+  ]
+ },
+ {
+  "name": "Danvers",
+  "state": "MA",
+  "lat": 42.5694,
+  "lng": -70.9425,
+  "miles": 15.6,
+  "zips": [
+   "01923"
+  ]
+ },
+ {
+  "name": "Accord",
+  "state": "MA",
+  "lat": 42.1745,
+  "lng": -70.8837,
+  "miles": 15.6,
+  "zips": [
+   "02018"
+  ]
+ },
+ {
+  "name": "Natick",
+  "state": "MA",
+  "lat": 42.2875,
+  "lng": -71.3574,
+  "miles": 16.1,
+  "zips": [
+   "01760"
+  ]
+ },
+ {
+  "name": "Avon",
+  "state": "MA",
+  "lat": 42.1258,
+  "lng": -71.0437,
+  "miles": 16.2,
+  "zips": [
+   "02322"
+  ]
+ },
+ {
+  "name": "Hathorne",
+  "state": "MA",
+  "lat": 42.5862,
+  "lng": -70.9745,
+  "miles": 16.2,
+  "zips": [
+   "01937"
+  ]
+ },
+ {
+  "name": "Middleton",
+  "state": "MA",
+  "lat": 42.5942,
+  "lng": -71.013,
+  "miles": 16.3,
+  "zips": [
+   "01949"
+  ]
+ },
+ {
+  "name": "Nutting Lake",
+  "state": "MA",
+  "lat": 42.5379,
+  "lng": -71.2689,
+  "miles": 16.3,
+  "zips": [
+   "01865"
+  ]
+ },
+ {
+  "name": "East Walpole",
+  "state": "MA",
+  "lat": 42.1532,
+  "lng": -71.2179,
+  "miles": 16.4,
+  "zips": [
+   "02032"
+  ]
+ },
+ {
+  "name": "Stoughton",
+  "state": "MA",
+  "lat": 42.1253,
+  "lng": -71.1074,
+  "miles": 16.4,
+  "zips": [
+   "02072"
+  ]
+ },
+ {
+  "name": "Beverly",
+  "state": "MA",
+  "lat": 42.5608,
+  "lng": -70.8759,
+  "miles": 16.7,
+  "zips": [
+   "01915"
+  ]
+ },
+ {
+  "name": "Billerica",
+  "state": "MA",
+  "lat": 42.5551,
+  "lng": -71.2604,
+  "miles": 16.9,
+  "zips": [
+   "01821",
+   "01822"
+  ]
+ },
+ {
+  "name": "Peabody",
+  "state": "MA",
+  "lat": 42.584,
+  "lng": -70.9202,
+  "miles": 17,
+  "zips": [
+   "01960",
+   "01961"
+  ]
+ },
+ {
+  "name": "North Scituate",
+  "state": "MA",
+  "lat": 42.219,
+  "lng": -70.7856,
+  "miles": 17,
+  "zips": [
+   "02060"
+  ]
+ },
+ {
+  "name": "Salem",
+  "state": "MA",
+  "lat": 42.5752,
+  "lng": -70.8897,
+  "miles": 17.2,
+  "zips": [
+   "01970",
+   "01971"
+  ]
+ },
+ {
+  "name": "Minot",
+  "state": "MA",
+  "lat": 42.2404,
+  "lng": -70.762,
+  "miles": 17.3,
+  "zips": [
+   "02055"
+  ]
+ },
+ {
+  "name": "Concord",
+  "state": "MA",
+  "lat": 42.4567,
+  "lng": -71.3747,
+  "miles": 17.4,
+  "zips": [
+   "01742"
+  ]
+ },
+ {
+  "name": "Medfield",
+  "state": "MA",
+  "lat": 42.1845,
+  "lng": -71.3048,
+  "miles": 17.5,
+  "zips": [
+   "02052"
+  ]
+ },
+ {
+  "name": "Abington",
+  "state": "MA",
+  "lat": 42.1167,
+  "lng": -70.9543,
+  "miles": 17.6,
+  "zips": [
+   "02351"
+  ]
+ },
+ {
+  "name": "Rockland",
+  "state": "MA",
+  "lat": 42.1293,
+  "lng": -70.9133,
+  "miles": 17.6,
+  "zips": [
+   "02370"
+  ]
+ },
+ {
+  "name": "Walpole",
+  "state": "MA",
+  "lat": 42.1444,
+  "lng": -71.2544,
+  "miles": 17.9,
+  "zips": [
+   "02081"
+  ]
+ },
+ {
+  "name": "Prides Crossing",
+  "state": "MA",
+  "lat": 42.5581,
+  "lng": -70.8257,
+  "miles": 18.1,
+  "zips": [
+   "01965"
+  ]
+ },
+ {
+  "name": "Sharon",
+  "state": "MA",
+  "lat": 42.1094,
+  "lng": -71.1759,
+  "miles": 18.3,
+  "zips": [
+   "02067"
+  ]
+ },
+ {
+  "name": "Norwell",
+  "state": "MA",
+  "lat": 42.1596,
+  "lng": -70.8217,
+  "miles": 18.4,
+  "zips": [
+   "02061"
+  ]
+ },
+ {
+  "name": "Sherborn",
+  "state": "MA",
+  "lat": 42.2331,
+  "lng": -71.3787,
+  "miles": 18.6,
+  "zips": [
+   "01770"
+  ]
+ },
+ {
+  "name": "Tewksbury",
+  "state": "MA",
+  "lat": 42.6028,
+  "lng": -71.2232,
+  "miles": 18.7,
+  "zips": [
+   "01876"
+  ]
+ },
+ {
+  "name": "Carlisle",
+  "state": "MA",
+  "lat": 42.5286,
+  "lng": -71.3519,
+  "miles": 18.9,
+  "zips": [
+   "01741"
+  ]
+ },
+ {
+  "name": "Sudbury",
+  "state": "MA",
+  "lat": 42.3837,
+  "lng": -71.4282,
+  "miles": 18.9,
+  "zips": [
+   "01776"
+  ]
+ },
+ {
+  "name": "North Billerica",
+  "state": "MA",
+  "lat": 42.5757,
+  "lng": -71.2902,
+  "miles": 19,
+  "zips": [
+   "01862"
+  ]
+ },
+ {
+  "name": "Scituate",
+  "state": "MA",
+  "lat": 42.2032,
+  "lng": -70.7525,
+  "miles": 19,
+  "zips": [
+   "02066"
+  ]
+ },
+ {
+  "name": "Wenham",
+  "state": "MA",
+  "lat": 42.6017,
+  "lng": -70.8786,
+  "miles": 19.1,
+  "zips": [
+   "01984"
+  ]
+ },
+ {
+  "name": "Brockton",
+  "state": "MA",
+  "lat": 42.0829,
+  "lng": -71.0191,
+  "miles": 19.3,
+  "zips": [
+   "02301",
+   "02302",
+   "02303",
+   "02304",
+   "02305"
+  ]
+ },
+ {
+  "name": "Framingham",
+  "state": "MA",
+  "lat": 42.3844,
+  "lng": -71.4475,
+  "miles": 19.9,
+  "zips": [
+   "01701",
+   "01702",
+   "01703",
+   "01704",
+   "01705"
+  ]
+ },
+ {
+  "name": "Greenbush",
+  "state": "MA",
+  "lat": 42.1793,
+  "lng": -70.7495,
+  "miles": 20.2,
+  "zips": [
+   "02040"
+  ]
+ },
+ {
+  "name": "Topsfield",
+  "state": "MA",
+  "lat": 42.6415,
+  "lng": -70.9488,
+  "miles": 20.2,
+  "zips": [
+   "01983"
+  ]
+ },
+ {
+  "name": "Whitman",
+  "state": "MA",
+  "lat": 42.0816,
+  "lng": -70.9381,
+  "miles": 20.2,
+  "zips": [
+   "02382"
+  ]
+ },
+ {
+  "name": "Hanover",
+  "state": "MA",
+  "lat": 42.1176,
+  "lng": -70.8366,
+  "miles": 20.3,
+  "zips": [
+   "02339",
+   "02340"
+  ]
+ },
+ {
+  "name": "Millis",
+  "state": "MA",
+  "lat": 42.1669,
+  "lng": -71.3607,
+  "miles": 20.4,
+  "zips": [
+   "02054"
+  ]
+ },
+ {
+  "name": "South Hamilton",
+  "state": "MA",
+  "lat": 42.6185,
+  "lng": -70.8561,
+  "miles": 20.6,
+  "zips": [
+   "01982"
+  ]
+ },
+ {
+  "name": "North Easton",
+  "state": "MA",
+  "lat": 42.0618,
+  "lng": -71.0997,
+  "miles": 20.7,
+  "zips": [
+   "02356",
+   "02357"
+  ]
+ },
+ {
+  "name": "Andover",
+  "state": "MA",
+  "lat": 42.6499,
+  "lng": -71.1692,
+  "miles": 20.8,
+  "zips": [
+   "01810",
+   "01812",
+   "01899",
+   "05501",
+   "05544"
+  ]
+ },
+ {
+  "name": "Maynard",
+  "state": "MA",
+  "lat": 42.4321,
+  "lng": -71.455,
+  "miles": 20.8,
+  "zips": [
+   "01754"
+  ]
+ },
+ {
+  "name": "Village of Nagog Woods",
+  "state": "MA",
+  "lat": 42.4851,
+  "lng": -71.4328,
+  "miles": 20.9,
+  "zips": [
+   "01718"
+  ]
+ },
+ {
+  "name": "North Marshfield",
+  "state": "MA",
+  "lat": 42.1432,
+  "lng": -70.7703,
+  "miles": 21,
+  "zips": [
+   "02059"
+  ]
+ },
+ {
+  "name": "Hamilton",
+  "state": "MA",
+  "lat": 42.6354,
+  "lng": -70.8791,
+  "miles": 21.1,
+  "zips": [
+   "01936"
+  ]
+ },
+ {
+  "name": "Manchester",
+  "state": "MA",
+  "lat": 42.5796,
+  "lng": -70.7674,
+  "miles": 21.2,
+  "zips": [
+   "01944"
+  ]
+ },
+ {
+  "name": "South Walpole",
+  "state": "MA",
+  "lat": 42.0992,
+  "lng": -71.2752,
+  "miles": 21.2,
+  "zips": [
+   "02071"
+  ]
+ },
+ {
+  "name": "New Town",
+  "state": "MA",
+  "lat": 42.4464,
+  "lng": -71.4594,
+  "miles": 21.3,
+  "zips": [
+   "02456"
+  ]
+ },
+ {
+  "name": "Acton",
+  "state": "MA",
+  "lat": 42.4751,
+  "lng": -71.4483,
+  "miles": 21.4,
+  "zips": [
+   "01720"
+  ]
+ },
+ {
+  "name": "Norfolk",
+  "state": "MA",
+  "lat": 42.1177,
+  "lng": -71.3269,
+  "miles": 21.6,
+  "zips": [
+   "02056"
+  ]
+ },
+ {
+  "name": "Ashland",
+  "state": "MA",
+  "lat": 42.2539,
+  "lng": -71.4583,
+  "miles": 21.7,
+  "zips": [
+   "01721"
+  ]
+ },
+ {
+  "name": "Chelmsford",
+  "state": "MA",
+  "lat": 42.5911,
+  "lng": -71.3556,
+  "miles": 22,
+  "zips": [
+   "01824"
+  ]
+ },
+ {
+  "name": "Marshfield Hills",
+  "state": "MA",
+  "lat": 42.1512,
+  "lng": -70.7341,
+  "miles": 22,
+  "zips": [
+   "02051"
+  ]
+ },
+ {
+  "name": "Holliston",
+  "state": "MA",
+  "lat": 42.2026,
+  "lng": -71.4361,
+  "miles": 22.1,
+  "zips": [
+   "01746"
+  ]
+ },
+ {
+  "name": "Boxford",
+  "state": "MA",
+  "lat": 42.6797,
+  "lng": -71.0114,
+  "miles": 22.2,
+  "zips": [
+   "01921"
+  ]
+ },
+ {
+  "name": "North Andover",
+  "state": "MA",
+  "lat": 42.6826,
+  "lng": -71.109,
+  "miles": 22.4,
+  "zips": [
+   "01845"
+  ]
+ },
+ {
+  "name": "Foxboro",
+  "state": "MA",
+  "lat": 42.0649,
+  "lng": -71.2441,
+  "miles": 22.5,
+  "zips": [
+   "02035"
+  ]
+ },
+ {
+  "name": "Hanson",
+  "state": "MA",
+  "lat": 42.0616,
+  "lng": -70.8651,
+  "miles": 22.9,
+  "zips": [
+   "02341"
+  ]
+ },
+ {
+  "name": "North Pembroke",
+  "state": "MA",
+  "lat": 42.0932,
+  "lng": -70.7925,
+  "miles": 22.9,
+  "zips": [
+   "02358"
+  ]
+ },
+ {
+  "name": "Fayville",
+  "state": "MA",
+  "lat": 42.2934,
+  "lng": -71.5028,
+  "miles": 23.1,
+  "zips": [
+   "01745"
+  ]
+ },
+ {
+  "name": "South Easton",
+  "state": "MA",
+  "lat": 42.0257,
+  "lng": -71.0988,
+  "miles": 23.2,
+  "zips": [
+   "02375"
+  ]
+ },
+ {
+  "name": "West Bridgewater",
+  "state": "MA",
+  "lat": 42.0255,
+  "lng": -71.0161,
+  "miles": 23.2,
+  "zips": [
+   "02379"
+  ]
+ },
+ {
+  "name": "Essex",
+  "state": "MA",
+  "lat": 42.6286,
+  "lng": -70.7828,
+  "miles": 23.3,
+  "zips": [
+   "01929"
+  ]
+ },
+ {
+  "name": "East Bridgewater",
+  "state": "MA",
+  "lat": 42.0315,
+  "lng": -70.945,
+  "miles": 23.4,
+  "zips": [
+   "02333"
+  ]
+ },
+ {
+  "name": "Lowell",
+  "state": "MA",
+  "lat": 42.6409,
+  "lng": -71.3176,
+  "miles": 23.5,
+  "zips": [
+   "01850",
+   "01851",
+   "01852",
+   "01853",
+   "01854"
+  ]
+ },
+ {
+  "name": "Medway",
+  "state": "MA",
+  "lat": 42.1514,
+  "lng": -71.4217,
+  "miles": 23.5,
+  "zips": [
+   "02053"
+  ]
+ },
+ {
+  "name": "Easton",
+  "state": "MA",
+  "lat": 42.0235,
+  "lng": -71.1324,
+  "miles": 23.6,
+  "zips": [
+   "02334"
+  ]
+ },
+ {
+  "name": "Stow",
+  "state": "MA",
+  "lat": 42.4308,
+  "lng": -71.515,
+  "miles": 23.8,
+  "zips": [
+   "01775"
+  ]
+ },
+ {
+  "name": "Humarock",
+  "state": "MA",
+  "lat": 42.1428,
+  "lng": -70.6935,
+  "miles": 24,
+  "zips": [
+   "02047"
+  ]
+ },
+ {
+  "name": "West Boxford",
+  "state": "MA",
+  "lat": 42.707,
+  "lng": -71.0639,
+  "miles": 24,
+  "zips": [
+   "01885"
+  ]
+ },
+ {
+  "name": "Lawrence",
+  "state": "MA",
+  "lat": 42.7044,
+  "lng": -71.1636,
+  "miles": 24.4,
+  "zips": [
+   "01840",
+   "01841",
+   "01842",
+   "01843"
+  ]
+ },
+ {
+  "name": "Pembroke",
+  "state": "MA",
+  "lat": 42.0621,
+  "lng": -70.8044,
+  "miles": 24.4,
+  "zips": [
+   "02359"
+  ]
+ },
+ {
+  "name": "Mansfield",
+  "state": "MA",
+  "lat": 42.0206,
+  "lng": -71.1939,
+  "miles": 24.5,
+  "zips": [
+   "02031",
+   "02048"
+  ]
+ },
+ {
+  "name": "Ipswich",
+  "state": "MA",
+  "lat": 42.6809,
+  "lng": -70.8494,
+  "miles": 24.6,
+  "zips": [
+   "01938"
+  ]
+ },
+ {
+  "name": "Southborough",
+  "state": "MA",
+  "lat": 42.2939,
+  "lng": -71.532,
+  "miles": 24.6,
+  "zips": [
+   "01772"
+  ]
+ },
+ {
+  "name": "Elmwood",
+  "state": "MA",
+  "lat": 42.0098,
+  "lng": -70.962,
+  "miles": 24.7,
+  "zips": [
+   "02337"
+  ]
+ },
+ {
+  "name": "Marlborough",
+  "state": "MA",
+  "lat": 42.3509,
+  "lng": -71.5434,
+  "miles": 24.7,
+  "zips": [
+   "01752"
+  ]
+ },
+ {
+  "name": "Westford",
+  "state": "MA",
+  "lat": 42.5864,
+  "lng": -71.4401,
+  "miles": 24.9,
+  "zips": [
+   "01886"
+  ]
+ },
+ {
+  "name": "Boxborough",
+  "state": "MA",
+  "lat": 42.4884,
+  "lng": -71.5178,
+  "miles": 25,
+  "zips": [
+   "01719"
+  ]
+ },
+ {
+  "name": "Bryantville",
+  "state": "MA",
+  "lat": 42.0407,
+  "lng": -70.8272,
+  "miles": 25.1,
+  "zips": [
+   "02327"
+  ]
+ },
+ {
+  "name": "Wrentham",
+  "state": "MA",
+  "lat": 42.0617,
+  "lng": -71.3396,
+  "miles": 25.1,
+  "zips": [
+   "02093"
+  ]
+ },
+ {
+  "name": "Littleton",
+  "state": "MA",
+  "lat": 42.5401,
+  "lng": -71.4877,
+  "miles": 25.2,
+  "zips": [
+   "01460"
+  ]
+ },
+ {
+  "name": "Marshfield",
+  "state": "MA",
+  "lat": 42.1062,
+  "lng": -70.6993,
+  "miles": 25.4,
+  "zips": [
+   "02050"
+  ]
+ },
+ {
+  "name": "North Chelmsford",
+  "state": "MA",
+  "lat": 42.6347,
+  "lng": -71.3908,
+  "miles": 25.4,
+  "zips": [
+   "01863"
+  ]
+ },
+ {
+  "name": "Dracut",
+  "state": "MA",
+  "lat": 42.6764,
+  "lng": -71.3186,
+  "miles": 25.5,
+  "zips": [
+   "01826"
+  ]
+ },
+ {
+  "name": "Franklin",
+  "state": "MA",
+  "lat": 42.0935,
+  "lng": -71.4058,
+  "miles": 25.6,
+  "zips": [
+   "02038"
+  ]
+ },
+ {
+  "name": "Rowley",
+  "state": "MA",
+  "lat": 42.7138,
+  "lng": -70.907,
+  "miles": 25.6,
+  "zips": [
+   "01969"
+  ]
+ },
+ {
+  "name": "Georgetown",
+  "state": "MA",
+  "lat": 42.7281,
+  "lng": -70.9822,
+  "miles": 25.7,
+  "zips": [
+   "01833"
+  ]
+ },
+ {
+  "name": "Hudson",
+  "state": "MA",
+  "lat": 42.3918,
+  "lng": -71.5609,
+  "miles": 25.7,
+  "zips": [
+   "01749"
+  ]
+ },
+ {
+  "name": "Hopkinton",
+  "state": "MA",
+  "lat": 42.219,
+  "lng": -71.5302,
+  "miles": 26,
+  "zips": [
+   "01748"
+  ]
+ },
+ {
+  "name": "Monponsett",
+  "state": "MA",
+  "lat": 42.0185,
+  "lng": -70.8475,
+  "miles": 26,
+  "zips": [
+   "02350"
+  ]
+ },
+ {
+  "name": "Methuen",
+  "state": "MA",
+  "lat": 42.728,
+  "lng": -71.181,
+  "miles": 26.2,
+  "zips": [
+   "01844"
+  ]
+ },
+ {
+  "name": "Bridgewater",
+  "state": "MA",
+  "lat": 41.9823,
+  "lng": -70.9726,
+  "miles": 26.5,
+  "zips": [
+   "02324",
+   "02325"
+  ]
+ },
+ {
+  "name": "Gloucester",
+  "state": "MA",
+  "lat": 42.6184,
+  "lng": -70.6671,
+  "miles": 26.8,
+  "zips": [
+   "01930",
+   "01931"
+  ]
+ },
+ {
+  "name": "Woodville",
+  "state": "MA",
+  "lat": 42.2376,
+  "lng": -71.562,
+  "miles": 27.1,
+  "zips": [
+   "01784"
+  ]
+ },
+ {
+  "name": "Halifax",
+  "state": "MA",
+  "lat": 42.0002,
+  "lng": -70.8448,
+  "miles": 27.2,
+  "zips": [
+   "02338"
+  ]
+ },
+ {
+  "name": "Groveland",
+  "state": "MA",
+  "lat": 42.753,
+  "lng": -71.027,
+  "miles": 27.2,
+  "zips": [
+   "01834"
+  ]
+ },
+ {
+  "name": "Ocean Bluff",
+  "state": "MA",
+  "lat": 42.0972,
+  "lng": -70.6516,
+  "miles": 27.6,
+  "zips": [
+   "02065"
+  ]
+ },
+ {
+  "name": "Norton",
+  "state": "MA",
+  "lat": 41.9718,
+  "lng": -71.1894,
+  "miles": 27.6,
+  "zips": [
+   "02766"
+  ]
+ },
+ {
+  "name": "Plainville",
+  "state": "MA",
+  "lat": 42.0124,
+  "lng": -71.3275,
+  "miles": 27.7,
+  "zips": [
+   "02762"
+  ]
+ },
+ {
+  "name": "Harvard",
+  "state": "MA",
+  "lat": 42.4986,
+  "lng": -71.5753,
+  "miles": 28,
+  "zips": [
+   "01451"
+  ]
+ },
+ {
+  "name": "Milford",
+  "state": "MA",
+  "lat": 42.1511,
+  "lng": -71.5274,
+  "miles": 28,
+  "zips": [
+   "01757"
+  ]
+ },
+ {
+  "name": "Byfield",
+  "state": "MA",
+  "lat": 42.7568,
+  "lng": -70.9351,
+  "miles": 28.1,
+  "zips": [
+   "01922"
+  ]
+ },
+ {
+  "name": "Sheldonville",
+  "state": "MA",
+  "lat": 42.0348,
+  "lng": -71.387,
+  "miles": 28.1,
+  "zips": [
+   "02070"
+  ]
+ },
+ {
+  "name": "Tyngsboro",
+  "state": "MA",
+  "lat": 42.6724,
+  "lng": -71.4158,
+  "miles": 28.2,
+  "zips": [
+   "01879"
+  ]
+ },
+ {
+  "name": "Pelham",
+  "state": "NH",
+  "lat": 42.7288,
+  "lng": -71.3046,
+  "miles": 28.4,
+  "zips": [
+   "03076"
+  ]
+ },
+ {
+  "name": "Bolton",
+  "state": "MA",
+  "lat": 42.4365,
+  "lng": -71.6076,
+  "miles": 28.5,
+  "zips": [
+   "01740"
+  ]
+ },
+ {
+  "name": "Haverhill",
+  "state": "MA",
+  "lat": 42.7722,
+  "lng": -71.097,
+  "miles": 28.5,
+  "zips": [
+   "01830",
+   "01831",
+   "01832",
+   "01835"
+  ]
+ },
+ {
+  "name": "Brant Rock",
+  "state": "MA",
+  "lat": 42.0818,
+  "lng": -70.6439,
+  "miles": 28.6,
+  "zips": [
+   "02020"
+  ]
+ },
+ {
+  "name": "Green Harbor",
+  "state": "MA",
+  "lat": 42.0696,
+  "lng": -70.6491,
+  "miles": 29,
+  "zips": [
+   "02041"
+  ]
+ },
+ {
+  "name": "Bellingham",
+  "state": "MA",
+  "lat": 42.0746,
+  "lng": -71.4768,
+  "miles": 29.1,
+  "zips": [
+   "02019"
+  ]
+ },
+ {
+  "name": "Westborough",
+  "state": "MA",
+  "lat": 42.2626,
+  "lng": -71.6125,
+  "miles": 29.1,
+  "zips": [
+   "01580",
+   "01581",
+   "01582"
+  ]
+ },
+ {
+  "name": "Hopedale",
+  "state": "MA",
+  "lat": 42.1268,
+  "lng": -71.5376,
+  "miles": 29.3,
+  "zips": [
+   "01747"
+  ]
+ },
+ {
+  "name": "Berlin",
+  "state": "MA",
+  "lat": 42.3844,
+  "lng": -71.6356,
+  "miles": 29.5,
+  "zips": [
+   "01503"
+  ]
+ },
+ {
+  "name": "Still River",
+  "state": "MA",
+  "lat": 42.4871,
+  "lng": -71.6131,
+  "miles": 29.6,
+  "zips": [
+   "01467"
+  ]
+ },
+ {
+  "name": "Raynham",
+  "state": "MA",
+  "lat": 41.9324,
+  "lng": -71.0469,
+  "miles": 29.6,
+  "zips": [
+   "02767"
+  ]
+ },
+ {
+  "name": "Chartley",
+  "state": "MA",
+  "lat": 41.9487,
+  "lng": -71.2259,
+  "miles": 29.7,
+  "zips": [
+   "02712"
+  ]
+ },
+ {
+  "name": "North Attleboro",
+  "state": "MA",
+  "lat": 41.9805,
+  "lng": -71.3313,
+  "miles": 29.7,
+  "zips": [
+   "02760",
+   "02761"
+  ]
+ },
+ {
+  "name": "Attleboro Falls",
+  "state": "MA",
+  "lat": 41.9726,
+  "lng": -71.3082,
+  "miles": 29.7,
+  "zips": [
+   "02763"
+  ]
+ },
+ {
+  "name": "Ayer",
+  "state": "MA",
+  "lat": 42.5591,
+  "lng": -71.5788,
+  "miles": 29.9,
+  "zips": [
+   "01432"
+  ]
+ },
+ {
+  "name": "Kingston",
+  "state": "MA",
+  "lat": 41.995,
+  "lng": -70.741,
+  "miles": 30,
+  "zips": [
+   "02364"
+  ]
+ },
+ {
+  "name": "Northborough",
+  "state": "MA",
+  "lat": 42.3182,
+  "lng": -71.6464,
+  "miles": 30.1,
+  "zips": [
+   "01532"
+  ]
+ },
+ {
+  "name": "Plympton",
+  "state": "MA",
+  "lat": 41.9655,
+  "lng": -70.8046,
+  "miles": 30.2,
+  "zips": [
+   "02367"
+  ]
+ },
+ {
+  "name": "West Newbury",
+  "state": "MA",
+  "lat": 42.7949,
+  "lng": -70.9778,
+  "miles": 30.3,
+  "zips": [
+   "01985"
+  ]
+ },
+ {
+  "name": "Duxbury",
+  "state": "MA",
+  "lat": 42.0052,
+  "lng": -70.7089,
+  "miles": 30.4,
+  "zips": [
+   "02331",
+   "02332"
+  ]
+ },
+ {
+  "name": "Rockport",
+  "state": "MA",
+  "lat": 42.658,
+  "lng": -70.6194,
+  "miles": 30.4,
+  "zips": [
+   "01966"
+  ]
+ },
+ {
+  "name": "Salem",
+  "state": "NH",
+  "lat": 42.7846,
+  "lng": -71.2176,
+  "miles": 30.4,
+  "zips": [
+   "03079"
+  ]
+ },
+ {
+  "name": "Upton",
+  "state": "MA",
+  "lat": 42.1756,
+  "lng": -71.6032,
+  "miles": 30.6,
+  "zips": [
+   "01568"
+  ]
+ },
+ {
+  "name": "Devens",
+  "state": "MA",
+  "lat": 42.5385,
+  "lng": -71.6115,
+  "miles": 30.8,
+  "zips": [
+   "01434"
+  ]
+ },
+ {
+  "name": "Dunstable",
+  "state": "MA",
+  "lat": 42.6739,
+  "lng": -71.4952,
+  "miles": 31,
+  "zips": [
+   "01827"
+  ]
+ },
+ {
+  "name": "Mendon",
+  "state": "MA",
+  "lat": 42.0967,
+  "lng": -71.5499,
+  "miles": 31,
+  "zips": [
+   "01756"
+  ]
+ },
+ {
+  "name": "Newbury",
+  "state": "MA",
+  "lat": 42.7835,
+  "lng": -70.8474,
+  "miles": 31.2,
+  "zips": [
+   "01951"
+  ]
+ },
+ {
+  "name": "Groton",
+  "state": "MA",
+  "lat": 42.6116,
+  "lng": -71.5691,
+  "miles": 31.3,
+  "zips": [
+   "01450",
+   "01470",
+   "01471"
+  ]
+ },
+ {
+  "name": "Clinton",
+  "state": "MA",
+  "lat": 42.4181,
+  "lng": -71.6828,
+  "miles": 32.1,
+  "zips": [
+   "01510"
+  ]
+ },
+ {
+  "name": "Attleboro",
+  "state": "MA",
+  "lat": 41.9296,
+  "lng": -71.3009,
+  "miles": 32.2,
+  "zips": [
+   "02703"
+  ]
+ },
+ {
+  "name": "Newburyport",
+  "state": "MA",
+  "lat": 42.813,
+  "lng": -70.8847,
+  "miles": 32.5,
+  "zips": [
+   "01950"
+  ]
+ },
+ {
+  "name": "South Lancaster",
+  "state": "MA",
+  "lat": 42.4435,
+  "lng": -71.6861,
+  "miles": 32.5,
+  "zips": [
+   "01561"
+  ]
+ },
+ {
+  "name": "Lancaster",
+  "state": "MA",
+  "lat": 42.451,
+  "lng": -71.6868,
+  "miles": 32.6,
+  "zips": [
+   "01523"
+  ]
+ },
+ {
+  "name": "Merrimac",
+  "state": "MA",
+  "lat": 42.8346,
+  "lng": -71.0047,
+  "miles": 32.9,
+  "zips": [
+   "01860"
+  ]
+ },
+ {
+  "name": "Plaistow",
+  "state": "NH",
+  "lat": 42.8356,
+  "lng": -71.0934,
+  "miles": 32.9,
+  "zips": [
+   "03865"
+  ]
+ },
+ {
+  "name": "Blackstone",
+  "state": "MA",
+  "lat": 42.0287,
+  "lng": -71.5269,
+  "miles": 33.1,
+  "zips": [
+   "01504"
+  ]
+ },
+ {
+  "name": "Windham",
+  "state": "NH",
+  "lat": 42.8051,
+  "lng": -71.3067,
+  "miles": 33.2,
+  "zips": [
+   "03087"
+  ]
+ },
+ {
+  "name": "Middleboro",
+  "state": "MA",
+  "lat": 41.8916,
+  "lng": -70.9051,
+  "miles": 33.3,
+  "zips": [
+   "02344",
+   "02346",
+   "02349"
+  ]
+ },
+ {
+  "name": "North Carver",
+  "state": "MA",
+  "lat": 41.9169,
+  "lng": -70.8013,
+  "miles": 33.3,
+  "zips": [
+   "02355"
+  ]
+ },
+ {
+  "name": "Atkinson",
+  "state": "NH",
+  "lat": 42.837,
+  "lng": -71.1603,
+  "miles": 33.4,
+  "zips": [
+   "03811"
+  ]
+ },
+ {
+  "name": "Shirley",
+  "state": "MA",
+  "lat": 42.5734,
+  "lng": -71.6483,
+  "miles": 33.5,
+  "zips": [
+   "01464"
+  ]
+ },
+ {
+  "name": "West Groton",
+  "state": "MA",
+  "lat": 42.6043,
+  "lng": -71.6273,
+  "miles": 33.5,
+  "zips": [
+   "01472"
+  ]
+ },
+ {
+  "name": "Hudson",
+  "state": "NH",
+  "lat": 42.769,
+  "lng": -71.4121,
+  "miles": 33.5,
+  "zips": [
+   "03051"
+  ]
+ },
+ {
+  "name": "East Taunton",
+  "state": "MA",
+  "lat": 41.8736,
+  "lng": -71.0192,
+  "miles": 33.7,
+  "zips": [
+   "02718"
+  ]
+ },
+ {
+  "name": "Northbridge",
+  "state": "MA",
+  "lat": 42.1494,
+  "lng": -71.6564,
+  "miles": 33.8,
+  "zips": [
+   "01534"
+  ]
+ },
+ {
+  "name": "Cumberland",
+  "state": "RI",
+  "lat": 41.9484,
+  "lng": -71.4154,
+  "miles": 33.8,
+  "zips": [
+   "02864"
+  ]
+ },
+ {
+  "name": "Grafton",
+  "state": "MA",
+  "lat": 42.2004,
+  "lng": -71.6868,
+  "miles": 33.9,
+  "zips": [
+   "01519"
+  ]
+ },
+ {
+  "name": "North Salem",
+  "state": "NH",
+  "lat": 42.837,
+  "lng": -71.2206,
+  "miles": 34,
+  "zips": [
+   "03073"
+  ]
+ },
+ {
+  "name": "North Grafton",
+  "state": "MA",
+  "lat": 42.2297,
+  "lng": -71.7037,
+  "miles": 34.2,
+  "zips": [
+   "01536"
+  ]
+ },
+ {
+  "name": "Boylston",
+  "state": "MA",
+  "lat": 42.3377,
+  "lng": -71.731,
+  "miles": 34.4,
+  "zips": [
+   "01505"
+  ]
+ },
+ {
+  "name": "Manville",
+  "state": "RI",
+  "lat": 41.9689,
+  "lng": -71.4741,
+  "miles": 34.4,
+  "zips": [
+   "02838"
+  ]
+ },
+ {
+  "name": "Pepperell",
+  "state": "MA",
+  "lat": 42.6689,
+  "lng": -71.5934,
+  "miles": 34.6,
+  "zips": [
+   "01463"
+  ]
+ },
+ {
+  "name": "Newton Junction",
+  "state": "NH",
+  "lat": 42.8619,
+  "lng": -71.04,
+  "miles": 34.7,
+  "zips": [
+   "03859"
+  ]
+ },
+ {
+  "name": "Amesbury",
+  "state": "MA",
+  "lat": 42.8559,
+  "lng": -70.9367,
+  "miles": 34.8,
+  "zips": [
+   "01913"
+  ]
+ },
+ {
+  "name": "Plymouth",
+  "state": "MA",
+  "lat": 41.9464,
+  "lng": -70.6702,
+  "miles": 34.8,
+  "zips": [
+   "02360",
+   "02361",
+   "02362"
+  ]
+ },
+ {
+  "name": "South Grafton",
+  "state": "MA",
+  "lat": 42.176,
+  "lng": -71.6927,
+  "miles": 34.8,
+  "zips": [
+   "01560"
+  ]
+ },
+ {
+  "name": "Albion",
+  "state": "RI",
+  "lat": 41.9512,
+  "lng": -71.4545,
+  "miles": 34.8,
+  "zips": [
+   "02802"
+  ]
+ },
+ {
+  "name": "Millville",
+  "state": "MA",
+  "lat": 42.0331,
+  "lng": -71.5798,
+  "miles": 34.9,
+  "zips": [
+   "01529"
+  ]
+ },
+ {
+  "name": "Linwood",
+  "state": "MA",
+  "lat": 42.0973,
+  "lng": -71.6448,
+  "miles": 35,
+  "zips": [
+   "01525"
+  ]
+ },
+ {
+  "name": "Nashua",
+  "state": "NH",
+  "lat": 42.7592,
+  "lng": -71.4823,
+  "miles": 35,
+  "zips": [
+   "03060",
+   "03061",
+   "03062",
+   "03063",
+   "03064"
+  ]
+ },
+ {
+  "name": "Newton",
+  "state": "NH",
+  "lat": 42.8678,
+  "lng": -71.042,
+  "miles": 35.1,
+  "zips": [
+   "03858"
+  ]
+ },
+ {
+  "name": "Woonsocket",
+  "state": "RI",
+  "lat": 41.9846,
+  "lng": -71.5194,
+  "miles": 35.1,
+  "zips": [
+   "02895"
+  ]
+ },
+ {
+  "name": "North Uxbridge",
+  "state": "MA",
+  "lat": 42.0876,
+  "lng": -71.6412,
+  "miles": 35.2,
+  "zips": [
+   "01538"
+  ]
+ },
+ {
+  "name": "Whitinsville",
+  "state": "MA",
+  "lat": 42.1153,
+  "lng": -71.6644,
+  "miles": 35.3,
+  "zips": [
+   "01588"
+  ]
+ },
+ {
+  "name": "North Dighton",
+  "state": "MA",
+  "lat": 41.8529,
+  "lng": -71.1485,
+  "miles": 35.3,
+  "zips": [
+   "02764"
+  ]
+ },
+ {
+  "name": "Salisbury",
+  "state": "MA",
+  "lat": 42.8507,
+  "lng": -70.8588,
+  "miles": 35.4,
+  "zips": [
+   "01952"
+  ]
+ },
+ {
+  "name": "Uxbridge",
+  "state": "MA",
+  "lat": 42.0744,
+  "lng": -71.6329,
+  "miles": 35.4,
+  "zips": [
+   "01569"
+  ]
+ },
+ {
+  "name": "Carver",
+  "state": "MA",
+  "lat": 41.8883,
+  "lng": -70.7678,
+  "miles": 35.8,
+  "zips": [
+   "02330"
+  ]
+ },
+ {
+  "name": "Forestdale",
+  "state": "RI",
+  "lat": 42.0002,
+  "lng": -71.5631,
+  "miles": 35.8,
+  "zips": [
+   "02824"
+  ]
+ },
+ {
+  "name": "Lakeville",
+  "state": "MA",
+  "lat": 41.8417,
+  "lng": -70.9539,
+  "miles": 36.2,
+  "zips": [
+   "02347",
+   "02348"
+  ]
+ },
+ {
+  "name": "Berkley",
+  "state": "MA",
+  "lat": 41.8353,
+  "lng": -71.0765,
+  "miles": 36.3,
+  "zips": [
+   "02779"
+  ]
+ },
+ {
+  "name": "Slatersville",
+  "state": "RI",
+  "lat": 41.9984,
+  "lng": -71.5763,
+  "miles": 36.4,
+  "zips": [
+   "02876"
+  ]
+ },
+ {
+  "name": "Hampstead",
+  "state": "NH",
+  "lat": 42.882,
+  "lng": -71.1758,
+  "miles": 36.5,
+  "zips": [
+   "03841"
+  ]
+ },
+ {
+  "name": "Rehoboth",
+  "state": "MA",
+  "lat": 41.8515,
+  "lng": -71.2545,
+  "miles": 36.5,
+  "zips": [
+   "02769"
+  ]
+ },
+ {
+  "name": "East Hampstead",
+  "state": "NH",
+  "lat": 42.8877,
+  "lng": -71.128,
+  "miles": 36.6,
+  "zips": [
+   "03826"
+  ]
+ },
+ {
+  "name": "Taunton",
+  "state": "MA",
+  "lat": 41.8306,
+  "lng": -71.0848,
+  "miles": 36.6,
+  "zips": [
+   "02780",
+   "02783"
+  ]
+ },
+ {
+  "name": "Lincoln",
+  "state": "RI",
+  "lat": 41.9089,
+  "lng": -71.4348,
+  "miles": 36.6,
+  "zips": [
+   "02865"
+  ]
+ },
+ {
+  "name": "North Smithfield",
+  "state": "RI",
+  "lat": 41.9724,
+  "lng": -71.5508,
+  "miles": 36.8,
+  "zips": [
+   "02896"
+  ]
+ },
+ {
+  "name": "Sterling",
+  "state": "MA",
+  "lat": 42.4354,
+  "lng": -71.7752,
+  "miles": 36.9,
+  "zips": [
+   "01564"
+  ]
+ },
+ {
+  "name": "Central Falls",
+  "state": "RI",
+  "lat": 41.8883,
+  "lng": -71.3945,
+  "miles": 36.9,
+  "zips": [
+   "02863"
+  ]
+ },
+ {
+  "name": "West Boylston",
+  "state": "MA",
+  "lat": 42.3584,
+  "lng": -71.7838,
+  "miles": 37,
+  "zips": [
+   "01583"
+  ]
+ },
+ {
+  "name": "Leominster",
+  "state": "MA",
+  "lat": 42.5274,
+  "lng": -71.7563,
+  "miles": 37.4,
+  "zips": [
+   "01453"
+  ]
+ },
+ {
+  "name": "Pawtucket",
+  "state": "RI",
+  "lat": 41.8718,
+  "lng": -71.3719,
+  "miles": 37.4,
+  "zips": [
+   "02860",
+   "02861",
+   "02862"
+  ]
+ },
+ {
+  "name": "Lunenburg",
+  "state": "MA",
+  "lat": 42.5884,
+  "lng": -71.7266,
+  "miles": 37.5,
+  "zips": [
+   "01462"
+  ]
+ },
+ {
+  "name": "Hollis",
+  "state": "NH",
+  "lat": 42.7485,
+  "lng": -71.5772,
+  "miles": 37.6,
+  "zips": [
+   "03049"
+  ]
+ },
+ {
+  "name": "Seabrook",
+  "state": "NH",
+  "lat": 42.8854,
+  "lng": -70.8646,
+  "miles": 37.6,
+  "zips": [
+   "03874"
+  ]
+ },
+ {
+  "name": "Millbury",
+  "state": "MA",
+  "lat": 42.1968,
+  "lng": -71.7644,
+  "miles": 37.8,
+  "zips": [
+   "01527"
+  ]
+ },
+ {
+  "name": "Townsend",
+  "state": "MA",
+  "lat": 42.6525,
+  "lng": -71.6896,
+  "miles": 38,
+  "zips": [
+   "01469"
+  ]
+ },
+ {
+  "name": "East Kingston",
+  "state": "NH",
+  "lat": 42.907,
+  "lng": -70.9876,
+  "miles": 38,
+  "zips": [
+   "03827"
+  ]
+ },
+ {
+  "name": "Dighton",
+  "state": "MA",
+  "lat": 41.8125,
+  "lng": -71.1427,
+  "miles": 38.1,
+  "zips": [
+   "02715"
+  ]
+ },
+ {
+  "name": "Kingston",
+  "state": "NH",
+  "lat": 42.9133,
+  "lng": -71.0639,
+  "miles": 38.2,
+  "zips": [
+   "03848"
+  ]
+ },
+ {
+  "name": "Shrewsbury",
+  "state": "MA",
+  "lat": 42.3248,
+  "lng": -71.8087,
+  "miles": 38.4,
+  "zips": [
+   "01545",
+   "01546"
+  ]
+ },
+ {
+  "name": "Derry",
+  "state": "NH",
+  "lat": 42.8874,
+  "lng": -71.302,
+  "miles": 38.5,
+  "zips": [
+   "03038"
+  ]
+ },
+ {
+  "name": "Londonderry",
+  "state": "NH",
+  "lat": 42.8656,
+  "lng": -71.3772,
+  "miles": 38.5,
+  "zips": [
+   "03053"
+  ]
+ },
+ {
+  "name": "Seekonk",
+  "state": "MA",
+  "lat": 41.8378,
+  "lng": -71.3224,
+  "miles": 38.5,
+  "zips": [
+   "02771"
+  ]
+ },
+ {
+  "name": "East Derry",
+  "state": "NH",
+  "lat": 42.8945,
+  "lng": -71.2912,
+  "miles": 38.8,
+  "zips": [
+   "03041"
+  ]
+ },
+ {
+  "name": "Assonet",
+  "state": "MA",
+  "lat": 41.7975,
+  "lng": -71.0607,
+  "miles": 38.9,
+  "zips": [
+   "02702"
+  ]
+ },
+ {
+  "name": "Rumford",
+  "state": "RI",
+  "lat": 41.8425,
+  "lng": -71.3559,
+  "miles": 38.9,
+  "zips": [
+   "02916"
+  ]
+ },
+ {
+  "name": "Danville",
+  "state": "NH",
+  "lat": 42.9234,
+  "lng": -71.121,
+  "miles": 39,
+  "zips": [
+   "03819"
+  ]
+ },
+ {
+  "name": "Litchfield",
+  "state": "NH",
+  "lat": 42.843,
+  "lng": -71.455,
+  "miles": 39,
+  "zips": [
+   "03052"
+  ]
+ },
+ {
+  "name": "Sutton",
+  "state": "MA",
+  "lat": 42.1266,
+  "lng": -71.7552,
+  "miles": 39.1,
+  "zips": [
+   "01590"
+  ]
+ },
+ {
+  "name": "White Horse Beach",
+  "state": "MA",
+  "lat": 41.9316,
+  "lng": -70.5611,
+  "miles": 39.1,
+  "zips": [
+   "02381"
+  ]
+ },
+ {
+  "name": "Worcester",
+  "state": "MA",
+  "lat": 42.2791,
+  "lng": -71.8171,
+  "miles": 39.1,
+  "zips": [
+   "01601",
+   "01602",
+   "01603",
+   "01604",
+   "01605",
+   "01606",
+   "01607",
+   "01608",
+   "01609",
+   "01610",
+   "01613",
+   "01614",
+   "01615",
+   "01653",
+   "01654",
+   "01655"
+  ]
+ },
+ {
+  "name": "South Carver",
+  "state": "MA",
+  "lat": 41.8501,
+  "lng": -70.7044,
+  "miles": 39.6,
+  "zips": [
+   "02366"
+  ]
+ },
+ {
+  "name": "Glendale",
+  "state": "RI",
+  "lat": 41.9762,
+  "lng": -71.6326,
+  "miles": 39.6,
+  "zips": [
+   "02826"
+  ]
+ },
+ {
+  "name": "Manchaug",
+  "state": "MA",
+  "lat": 42.0945,
+  "lng": -71.7476,
+  "miles": 39.7,
+  "zips": [
+   "01526"
+  ]
+ },
+ {
+  "name": "Smithfield",
+  "state": "RI",
+  "lat": 41.8964,
+  "lng": -71.5207,
+  "miles": 39.8,
+  "zips": [
+   "02917"
+  ]
+ },
+ {
+  "name": "Holden",
+  "state": "MA",
+  "lat": 42.342,
+  "lng": -71.8414,
+  "miles": 40,
+  "zips": [
+   "01520"
+  ]
+ },
+ {
+  "name": "Sandown",
+  "state": "NH",
+  "lat": 42.9308,
+  "lng": -71.1861,
+  "miles": 40,
+  "zips": [
+   "03873"
+  ]
+ },
+ {
+  "name": "Hampton Falls",
+  "state": "NH",
+  "lat": 42.9263,
+  "lng": -70.8876,
+  "miles": 40.1,
+  "zips": [
+   "03844"
+  ]
+ },
+ {
+  "name": "West Millbury",
+  "state": "MA",
+  "lat": 42.1712,
+  "lng": -71.8037,
+  "miles": 40.3,
+  "zips": [
+   "01586"
+  ]
+ },
+ {
+  "name": "Harrisville",
+  "state": "RI",
+  "lat": 41.9764,
+  "lng": -71.6534,
+  "miles": 40.4,
+  "zips": [
+   "02830"
+  ]
+ },
+ {
+  "name": "Brookline",
+  "state": "NH",
+  "lat": 42.7384,
+  "lng": -71.6663,
+  "miles": 40.5,
+  "zips": [
+   "03033"
+  ]
+ },
+ {
+  "name": "Fitchburg",
+  "state": "MA",
+  "lat": 42.5796,
+  "lng": -71.8031,
+  "miles": 40.8,
+  "zips": [
+   "01420"
+  ]
+ },
+ {
+  "name": "Manomet",
+  "state": "MA",
+  "lat": 41.8882,
+  "lng": -70.581,
+  "miles": 40.8,
+  "zips": [
+   "02345"
+  ]
+ },
+ {
+  "name": "North Providence",
+  "state": "RI",
+  "lat": 41.8547,
+  "lng": -71.4735,
+  "miles": 40.9,
+  "zips": [
+   "02911"
+  ]
+ },
+ {
+  "name": "Oakland",
+  "state": "RI",
+  "lat": 41.9573,
+  "lng": -71.6478,
+  "miles": 41,
+  "zips": [
+   "02858"
+  ]
+ },
+ {
+  "name": "East Providence",
+  "state": "RI",
+  "lat": 41.8138,
+  "lng": -71.3688,
+  "miles": 41,
+  "zips": [
+   "02914"
+  ]
+ },
+ {
+  "name": "West Townsend",
+  "state": "MA",
+  "lat": 42.6678,
+  "lng": -71.7522,
+  "miles": 41.2,
+  "zips": [
+   "01474"
+  ]
+ },
+ {
+  "name": "Auburn",
+  "state": "MA",
+  "lat": 42.2055,
+  "lng": -71.8391,
+  "miles": 41.3,
+  "zips": [
+   "01501"
+  ]
+ },
+ {
+  "name": "Douglas",
+  "state": "MA",
+  "lat": 42.0528,
+  "lng": -71.7509,
+  "miles": 41.3,
+  "zips": [
+   "01516"
+  ]
+ },
+ {
+  "name": "Mapleville",
+  "state": "RI",
+  "lat": 41.9417,
+  "lng": -71.6376,
+  "miles": 41.4,
+  "zips": [
+   "02839"
+  ]
+ },
+ {
+  "name": "Jefferson",
+  "state": "MA",
+  "lat": 42.3755,
+  "lng": -71.8706,
+  "miles": 41.5,
+  "zips": [
+   "01522"
+  ]
+ },
+ {
+  "name": "East Freetown",
+  "state": "MA",
+  "lat": 41.7635,
+  "lng": -70.9677,
+  "miles": 41.5,
+  "zips": [
+   "02717"
+  ]
+ },
+ {
+  "name": "Providence",
+  "state": "RI",
+  "lat": 41.8234,
+  "lng": -71.4216,
+  "miles": 41.5,
+  "zips": [
+   "02901",
+   "02902",
+   "02903",
+   "02904",
+   "02905",
+   "02906",
+   "02907",
+   "02908",
+   "02909",
+   "02912",
+   "02918",
+   "02940"
+  ]
+ },
+ {
+  "name": "Dartmouth",
+  "state": "MA",
+  "lat": 41.7562,
+  "lng": -71.0671,
+  "miles": 41.7,
+  "zips": [
+   "02714"
+  ]
+ },
+ {
+  "name": "Raynham Center",
+  "state": "MA",
+  "lat": 41.7562,
+  "lng": -71.0671,
+  "miles": 41.7,
+  "zips": [
+   "02768"
+  ]
+ },
+ {
+  "name": "Merrimack",
+  "state": "NH",
+  "lat": 42.8667,
+  "lng": -71.5128,
+  "miles": 41.9,
+  "zips": [
+   "03054"
+  ]
+ },
+ {
+  "name": "Princeton",
+  "state": "MA",
+  "lat": 42.4508,
+  "lng": -71.8762,
+  "miles": 42.2,
+  "zips": [
+   "01541"
+  ]
+ },
+ {
+  "name": "Greenville",
+  "state": "RI",
+  "lat": 41.8734,
+  "lng": -71.5569,
+  "miles": 42.2,
+  "zips": [
+   "02828"
+  ]
+ },
+ {
+  "name": "Cherry Valley",
+  "state": "MA",
+  "lat": 42.2373,
+  "lng": -71.875,
+  "miles": 42.6,
+  "zips": [
+   "01611"
+  ]
+ },
+ {
+  "name": "Hampton",
+  "state": "NH",
+  "lat": 42.9709,
+  "lng": -70.9187,
+  "miles": 42.8,
+  "zips": [
+   "03842",
+   "03843"
+  ]
+ },
+ {
+  "name": "West Wareham",
+  "state": "MA",
+  "lat": 41.7796,
+  "lng": -70.7642,
+  "miles": 42.9,
+  "zips": [
+   "02576"
+  ]
+ },
+ {
+  "name": "Rochester",
+  "state": "MA",
+  "lat": 41.7591,
+  "lng": -70.8523,
+  "miles": 42.9,
+  "zips": [
+   "02770"
+  ]
+ },
+ {
+  "name": "Harmony",
+  "state": "RI",
+  "lat": 41.8793,
+  "lng": -71.5894,
+  "miles": 42.9,
+  "zips": [
+   "02829"
+  ]
+ },
+ {
+  "name": "East Princeton",
+  "state": "MA",
+  "lat": 42.46,
+  "lng": -71.89,
+  "miles": 43,
+  "zips": [
+   "01517"
+  ]
+ },
+ {
+  "name": "Chester",
+  "state": "NH",
+  "lat": 42.9678,
+  "lng": -71.245,
+  "miles": 43,
+  "zips": [
+   "03036"
+  ]
+ },
+ {
+  "name": "Swansea",
+  "state": "MA",
+  "lat": 41.7473,
+  "lng": -71.2122,
+  "miles": 43.1,
+  "zips": [
+   "02777"
+  ]
+ },
+ {
+  "name": "Fremont",
+  "state": "NH",
+  "lat": 42.984,
+  "lng": -71.1218,
+  "miles": 43.2,
+  "zips": [
+   "03044"
+  ]
+ },
+ {
+  "name": "Somerset",
+  "state": "MA",
+  "lat": 41.7391,
+  "lng": -71.1636,
+  "miles": 43.2,
+  "zips": [
+   "02725",
+   "02726"
+  ]
+ },
+ {
+  "name": "Pascoag",
+  "state": "RI",
+  "lat": 41.9627,
+  "lng": -71.7099,
+  "miles": 43.2,
+  "zips": [
+   "02859"
+  ]
+ },
+ {
+  "name": "Exeter",
+  "state": "NH",
+  "lat": 42.9815,
+  "lng": -70.9478,
+  "miles": 43.3,
+  "zips": [
+   "03833"
+  ]
+ },
+ {
+  "name": "Riverside",
+  "state": "RI",
+  "lat": 41.7723,
+  "lng": -71.3542,
+  "miles": 43.3,
+  "zips": [
+   "02915"
+  ]
+ },
+ {
+  "name": "Johnston",
+  "state": "RI",
+  "lat": 41.8274,
+  "lng": -71.52,
+  "miles": 43.7,
+  "zips": [
+   "02919"
+  ]
+ },
+ {
+  "name": "Paxton",
+  "state": "MA",
+  "lat": 42.3066,
+  "lng": -71.9202,
+  "miles": 44.1,
+  "zips": [
+   "01612"
+  ]
+ },
+ {
+  "name": "Amherst",
+  "state": "NH",
+  "lat": 42.8569,
+  "lng": -71.6075,
+  "miles": 44.2,
+  "zips": [
+   "03031"
+  ]
+ },
+ {
+  "name": "Chepachet",
+  "state": "RI",
+  "lat": 41.9155,
+  "lng": -71.6795,
+  "miles": 44.2,
+  "zips": [
+   "02814"
+  ]
+ },
+ {
+  "name": "Ashby",
+  "state": "MA",
+  "lat": 42.6745,
+  "lng": -71.8174,
+  "miles": 44.3,
+  "zips": [
+   "01431"
+  ]
+ },
+ {
+  "name": "North Hampton",
+  "state": "NH",
+  "lat": 42.9776,
+  "lng": -70.8267,
+  "miles": 44.3,
+  "zips": [
+   "03862"
+  ]
+ },
+ {
+  "name": "North Oxford",
+  "state": "MA",
+  "lat": 42.1655,
+  "lng": -71.886,
+  "miles": 44.4,
+  "zips": [
+   "01537"
+  ]
+ },
+ {
+  "name": "Milford",
+  "state": "NH",
+  "lat": 42.8285,
+  "lng": -71.6606,
+  "miles": 44.5,
+  "zips": [
+   "03055"
+  ]
+ },
+ {
+  "name": "Barrington",
+  "state": "RI",
+  "lat": 41.7443,
+  "lng": -71.3175,
+  "miles": 44.6,
+  "zips": [
+   "02806"
+  ]
+ },
+ {
+  "name": "Rochdale",
+  "state": "MA",
+  "lat": 42.1997,
+  "lng": -71.9069,
+  "miles": 44.7,
+  "zips": [
+   "01542"
+  ]
+ },
+ {
+  "name": "Greenville",
+  "state": "NH",
+  "lat": 42.7482,
+  "lng": -71.7619,
+  "miles": 44.7,
+  "zips": [
+   "03048"
+  ]
+ },
+ {
+  "name": "Leicester",
+  "state": "MA",
+  "lat": 42.237,
+  "lng": -71.9188,
+  "miles": 44.8,
+  "zips": [
+   "01524"
+  ]
+ },
+ {
+  "name": "Oxford",
+  "state": "MA",
+  "lat": 42.1129,
+  "lng": -71.8687,
+  "miles": 44.8,
+  "zips": [
+   "01540"
+  ]
+ },
+ {
+  "name": "Warren",
+  "state": "RI",
+  "lat": 41.7256,
+  "lng": -71.2702,
+  "miles": 45.2,
+  "zips": [
+   "02885"
+  ]
+ },
+ {
+  "name": "Westminster",
+  "state": "MA",
+  "lat": 42.5471,
+  "lng": -71.9101,
+  "miles": 45.3,
+  "zips": [
+   "01441",
+   "01473"
+  ]
+ },
+ {
+  "name": "Rye Beach",
+  "state": "NH",
+  "lat": 42.9806,
+  "lng": -70.7719,
+  "miles": 45.3,
+  "zips": [
+   "03871"
+  ]
+ },
+ {
+  "name": "Rutland",
+  "state": "MA",
+  "lat": 42.3762,
+  "lng": -71.949,
+  "miles": 45.5,
+  "zips": [
+   "01543"
+  ]
+ },
+ {
+  "name": "Wareham",
+  "state": "MA",
+  "lat": 41.7541,
+  "lng": -70.7116,
+  "miles": 45.5,
+  "zips": [
+   "02571"
+  ]
+ },
+ {
+  "name": "Webster",
+  "state": "MA",
+  "lat": 42.0521,
+  "lng": -71.8486,
+  "miles": 45.7,
+  "zips": [
+   "01570"
+  ]
+ },
+ {
+  "name": "East Wareham",
+  "state": "MA",
+  "lat": 41.7682,
+  "lng": -70.6532,
+  "miles": 45.9,
+  "zips": [
+   "02538"
+  ]
+ },
+ {
+  "name": "Cranston",
+  "state": "RI",
+  "lat": 41.7699,
+  "lng": -71.4701,
+  "miles": 45.9,
+  "zips": [
+   "02910",
+   "02920",
+   "02921"
+  ]
+ },
+ {
+  "name": "Auburn",
+  "state": "NH",
+  "lat": 42.9925,
+  "lng": -71.3449,
+  "miles": 46,
+  "zips": [
+   "03032"
+  ]
+ },
+ {
+  "name": "North Scituate",
+  "state": "RI",
+  "lat": 41.8439,
+  "lng": -71.6242,
+  "miles": 46,
+  "zips": [
+   "02857"
+  ]
+ },
+ {
+  "name": "Fall River",
+  "state": "MA",
+  "lat": 41.6971,
+  "lng": -71.1521,
+  "miles": 46.1,
+  "zips": [
+   "02720",
+   "02721",
+   "02722",
+   "02723",
+   "02724"
+  ]
+ },
+ {
+  "name": "Stratham",
+  "state": "NH",
+  "lat": 43.0194,
+  "lng": -70.8997,
+  "miles": 46.3,
+  "zips": [
+   "03885"
+  ]
+ },
+ {
+  "name": "Acushnet",
+  "state": "MA",
+  "lat": 41.6997,
+  "lng": -70.9087,
+  "miles": 46.3,
+  "zips": [
+   "02743"
+  ]
+ },
+ {
+  "name": "Bedford",
+  "state": "NH",
+  "lat": 42.9403,
+  "lng": -71.5213,
+  "miles": 46.5,
+  "zips": [
+   "03110"
+  ]
+ },
+ {
+  "name": "Prudence Island",
+  "state": "RI",
+  "lat": 41.7071,
+  "lng": -71.2868,
+  "miles": 46.6,
+  "zips": [
+   "02872"
+  ]
+ },
+ {
+  "name": "Raymond",
+  "state": "NH",
+  "lat": 43.0325,
+  "lng": -71.1912,
+  "miles": 46.9,
+  "zips": [
+   "03077"
+  ]
+ },
+ {
+  "name": "Onset",
+  "state": "MA",
+  "lat": 41.7476,
+  "lng": -70.6582,
+  "miles": 47,
+  "zips": [
+   "02558"
+  ]
+ },
+ {
+  "name": "Newfields",
+  "state": "NH",
+  "lat": 43.0374,
+  "lng": -70.9782,
+  "miles": 47,
+  "zips": [
+   "03856"
+  ]
+ },
+ {
+  "name": "Epping",
+  "state": "NH",
+  "lat": 43.0411,
+  "lng": -71.0764,
+  "miles": 47.1,
+  "zips": [
+   "03042"
+  ]
+ },
+ {
+  "name": "Rye",
+  "state": "NH",
+  "lat": 43.0095,
+  "lng": -70.7652,
+  "miles": 47.3,
+  "zips": [
+   "03870"
+  ]
+ },
+ {
+  "name": "Marion",
+  "state": "MA",
+  "lat": 41.7095,
+  "lng": -70.7613,
+  "miles": 47.5,
+  "zips": [
+   "02738"
+  ]
+ },
+ {
+  "name": "Thompson",
+  "state": "CT",
+  "lat": 41.9803,
+  "lng": -71.8376,
+  "miles": 47.7,
+  "zips": [
+   "06277"
+  ]
+ },
+ {
+  "name": "Dudley",
+  "state": "MA",
+  "lat": 42.0489,
+  "lng": -71.8932,
+  "miles": 47.8,
+  "zips": [
+   "01571"
+  ]
+ },
+ {
+  "name": "Sagamore Beach",
+  "state": "MA",
+  "lat": 41.7933,
+  "lng": -70.5196,
+  "miles": 47.9,
+  "zips": [
+   "02562"
+  ]
+ },
+ {
+  "name": "Greenland",
+  "state": "NH",
+  "lat": 43.0353,
+  "lng": -70.8475,
+  "miles": 47.9,
+  "zips": [
+   "03840"
+  ]
+ },
+ {
+  "name": "Manchester",
+  "state": "NH",
+  "lat": 42.9898,
+  "lng": -71.453,
+  "miles": 47.9,
+  "zips": [
+   "03101",
+   "03102",
+   "03103",
+   "03104",
+   "03105",
+   "03107",
+   "03108",
+   "03109",
+   "03111"
+  ]
+ },
+ {
+  "name": "Bristol",
+  "state": "RI",
+  "lat": 41.6825,
+  "lng": -71.2676,
+  "miles": 48,
+  "zips": [
+   "02809"
+  ]
+ },
+ {
+  "name": "Warwick",
+  "state": "RI",
+  "lat": 41.7165,
+  "lng": -71.4156,
+  "miles": 48.1,
+  "zips": [
+   "02886",
+   "02887",
+   "02888",
+   "02889"
+  ]
+ },
+ {
+  "name": "Spencer",
+  "state": "MA",
+  "lat": 42.2441,
+  "lng": -71.9906,
+  "miles": 48.3,
+  "zips": [
+   "01562"
+  ]
+ },
+ {
+  "name": "Wilton",
+  "state": "NH",
+  "lat": 42.8368,
+  "lng": -71.7541,
+  "miles": 48.3,
+  "zips": [
+   "03086"
+  ]
+ },
+ {
+  "name": "Ashburnham",
+  "state": "MA",
+  "lat": 42.6496,
+  "lng": -71.9267,
+  "miles": 48.5,
+  "zips": [
+   "01430"
+  ]
+ },
+ {
+  "name": "East Candia",
+  "state": "NH",
+  "lat": 43.0481,
+  "lng": -71.2487,
+  "miles": 48.5,
+  "zips": [
+   "03040"
+  ]
+ },
+ {
+  "name": "Mont Vernon",
+  "state": "NH",
+  "lat": 42.8976,
+  "lng": -71.6762,
+  "miles": 48.6,
+  "zips": [
+   "03057"
+  ]
+ },
+ {
+  "name": "Charlton Depot",
+  "state": "MA",
+  "lat": 42.1731,
+  "lng": -71.9787,
+  "miles": 48.8,
+  "zips": [
+   "01509"
+  ]
+ },
+ {
+  "name": "Hubbardston",
+  "state": "MA",
+  "lat": 42.4865,
+  "lng": -72.0012,
+  "miles": 48.8,
+  "zips": [
+   "01452"
+  ]
+ },
+ {
+  "name": "Charlton",
+  "state": "MA",
+  "lat": 42.1379,
+  "lng": -71.9664,
+  "miles": 48.9,
+  "zips": [
+   "01507"
+  ]
+ },
+ {
+  "name": "Sagamore",
+  "state": "MA",
+  "lat": 41.7703,
+  "lng": -70.5337,
+  "miles": 48.9,
+  "zips": [
+   "02561"
+  ]
+ },
+ {
+  "name": "New Ipswich",
+  "state": "NH",
+  "lat": 42.7511,
+  "lng": -71.8703,
+  "miles": 49.3,
+  "zips": [
+   "03071"
+  ]
+ },
+ {
+  "name": "Hope",
+  "state": "RI",
+  "lat": 41.7516,
+  "lng": -71.5612,
+  "miles": 49.3,
+  "zips": [
+   "02831"
+  ]
+ },
+ {
+  "name": "Provincetown",
+  "state": "MA",
+  "lat": 42.0534,
+  "lng": -70.1865,
+  "miles": 49.4,
+  "zips": [
+   "02657"
+  ]
+ },
+ {
+  "name": "Newmarket",
+  "state": "NH",
+  "lat": 43.0726,
+  "lng": -70.9553,
+  "miles": 49.5,
+  "zips": [
+   "03857"
+  ]
+ },
+ {
+  "name": "Gardner",
+  "state": "MA",
+  "lat": 42.574,
+  "lng": -71.9898,
+  "miles": 49.7,
+  "zips": [
+   "01440"
+  ]
+ },
+ {
+  "name": "Charlton City",
+  "state": "MA",
+  "lat": 42.1459,
+  "lng": -71.9884,
+  "miles": 49.8,
+  "zips": [
+   "01508"
+  ]
+ },
+ {
+  "name": "Monument Beach",
+  "state": "MA",
+  "lat": 41.7196,
+  "lng": -70.612,
+  "miles": 49.8,
+  "zips": [
+   "02553"
+  ]
+ },
+ {
+  "name": "Candia",
+  "state": "NH",
+  "lat": 43.0585,
+  "lng": -71.3049,
+  "miles": 49.8,
+  "zips": [
+   "03034"
+  ]
+ },
+ {
+  "name": "Mattapoisett",
+  "state": "MA",
+  "lat": 41.6618,
+  "lng": -70.8164,
+  "miles": 49.8,
+  "zips": [
+   "02739"
+  ]
+ },
+ {
+  "name": "New Bedford",
+  "state": "MA",
+  "lat": 41.6452,
+  "lng": -70.9317,
+  "miles": 49.8,
+  "zips": [
+   "02740",
+   "02741",
+   "02742",
+   "02744",
+   "02745",
+   "02746"
+  ]
+ }
+]

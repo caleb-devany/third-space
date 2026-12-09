@@ -1,0 +1,31 @@
+{
+  "name": "third-space",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Third Space: a calendar of live music, movies, plays, stand-up and social events within 50 miles of Boston.",
+  "workspaces": [
+    "apps/web",
+    "apps/mobile",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:web": "npm run dev -w web",
+    "dev:mobile": "npm run start -w mobile",
+    "dev:api": "node scripts/run-python.mjs manage.py runserver 0.0.0.0:8000",
+    "api:setup": "node scripts/run-python.mjs manage.py migrate && node scripts/run-python.mjs manage.py load_venues && node scripts/run-python.mjs manage.py load_sources",
+    "api:demo-events": "node scripts/run-python.mjs manage.py seed_demo_events",
+    "api:scrape": "node scripts/run-python.mjs manage.py scrape --all",
+    "api:scheduler": "node scripts/run-python.mjs manage.py run_scheduler",
+    "api:test": "node scripts/run-python.mjs manage.py test",
+    "test": "npm run test -w @third-space/shared && npm run api:test",
+    "typecheck": "npm run typecheck -w @third-space/shared && npm run typecheck -w web && npm run typecheck -w mobile",
+    "lint": "npm run lint -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

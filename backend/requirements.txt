@@ -1,0 +1,20 @@
+# Core API
+Django>=6.1,<6.2
+djangorestframework>=3.18,<4
+django-cors-headers>=4.9,<5
+python-dotenv>=1.2
+dj-database-url>=3.1
+
+# Scraping
+httpx>=0.29,<1
+beautifulsoup4>=4.15
+python-dateutil>=2.9
+icalendar>=7
+
+# Scheduling (runs inside `manage.py run_scheduler`; no Redis needed)
+APScheduler>=3.11,<4
+
+# Optional, install when you need them:
+#   psycopg[binary]>=3.3     -> if you switch DATABASE_URL to Postgres
+#   playwright>=1.50         -> for venue sites that only render with JavaScript
+#                               (then run: python -m playwright install chromium)

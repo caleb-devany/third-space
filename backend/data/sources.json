@@ -1,0 +1,66 @@
+{
+  "_note": "Loaded by `python manage.py load_sources`. The venue sources below are enabled so every category has live events (each was checked for robots.txt and readable JSON-LD/iCal). `venue` pins every event from a source to that venue slug in venues.json. For any other venue: open its site, find its events/calendar page, paste that URL into the Source in the admin, enable it, and run 'Scrape selected sources now'. load_sources also creates a disabled jsonld Source for every tier-1 venue in venues.json.",
+  "sources": [
+    {
+      "key": "ticketmaster",
+      "name": "Ticketmaster",
+      "kind": "ticketmaster",
+      "url": "https://app.ticketmaster.com/discovery/v2/events.json",
+      "enabled": true,
+      "config": {"radius": 50, "days": 60, "max_pages": 5, "page_size": 200},
+      "notes": "Needs TICKETMASTER_API_KEY in .env. Covers Live Nation / Ticketmaster venues in one pass."
+    },
+    {
+      "key": "the-boston-calendar",
+      "name": "The Boston Calendar",
+      "kind": "jsonld",
+      "url": "https://www.thebostoncalendar.com/events",
+      "default_category": "social",
+      "enabled": true,
+      "config": {"follow_links": "a[href*='/events/']", "url_contains": "/events/", "max_pages": 40},
+      "notes": "Social. Best source for markets, festivals (e.g. the Brighton Bazaar), trivia and community events. Event pages carry schema.org Event data."
+    },
+    {
+      "key": "brattle-theatre",
+      "name": "Brattle Theatre",
+      "kind": "jsonld",
+      "url": "https://brattlefilm.org/coming-soon/",
+      "venue": "brattle-theatre",
+      "default_category": "movie",
+      "enabled": true,
+      "notes": "Movies. The Coming Soon page lists every screening as ScreeningEvent JSON-LD with showtimes (the homepage's JSON-LD is stale)."
+    },
+    {
+      "key": "laugh-boston",
+      "name": "Laugh Boston",
+      "kind": "jsonld",
+      "url": "https://calendar.laughboston.com/",
+      "venue": "laugh-boston",
+      "default_category": "standup",
+      "enabled": true,
+      "notes": "Stand-up. Use the calendar subdomain: it has showtimes, while laughboston.com's JSON-LD has dates only."
+    },
+    {
+      "key": "club-passim",
+      "name": "Club Passim",
+      "kind": "jsonld",
+      "url": "https://www.passim.org/live-music/",
+      "venue": "club-passim",
+      "default_category": "live_music",
+      "enabled": true,
+      "config": {"follow_links": "a[href*='/live-music/events/']", "url_contains": "/live-music/events/", "max_pages": 30, "local_time": true},
+      "notes": "Live music. The listing has no JSON-LD; each show page does. The pages call the venue 'Passim', so the source is pinned to club-passim. Show times are labeled UTC but are Boston time, hence local_time."
+    },
+    {
+      "key": "speakeasy-stage",
+      "name": "SpeakEasy Stage",
+      "kind": "ical",
+      "url": "https://www.speakeasystage.com/events/?ical=1",
+      "venue": "calderwood-pavilion-at-the-bca-speakeasy-stage-company-one",
+      "default_category": "play",
+      "enabled": true,
+      "config": {"default_url": "https://www.speakeasystage.com/", "local_time": true},
+      "notes": "Plays. WordPress 'The Events Calendar' iCal feed. Includes readings and script discussions as well as productions. The feed labels Boston times as UTC, hence local_time."
+    }
+  ]
+}

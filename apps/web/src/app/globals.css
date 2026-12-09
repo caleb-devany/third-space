@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+/* Nexa is loaded from /public/fonts if you've added it (see public/fonts/README.md). */
+@font-face {
+  font-family: "Nexa";
+  src: url("/fonts/Nexa-Light.otf") format("opentype");
+  font-weight: 300 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nexa";
+  src: url("/fonts/Nexa-Bold.otf") format("opentype");
+  font-weight: 600 800;
+  font-display: swap;
+}
+
+/*
+ * Design tokens. Mirrors packages/shared/src/tokens.ts; keep the two in sync.
+ * Usage: bg-prussian, bg-navy, bg-yale, text-cerulean, text-paper, bg-cat-music ...
+ */
+@theme {
+  --color-prussian: #0a1128;
+  --color-navy: #001f54;
+  --color-yale: #034078;
+  --color-cerulean: #1282a2;
+  --color-paper: #fefcfb;
+
+  --color-cat-live_music: #f6c453;
+  --color-cat-movie: #ef6f8e;
+  --color-cat-play: #a78bfa;
+  --color-cat-standup: #4ade9b;
+  --color-cat-social: #ff8c5a;
+
+  --font-sans: "Nexa", "Avenir Next", "Century Gothic", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--color-prussian);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Placeholder-only inputs: the placeholder carries the label, so make it legible. */
+input::placeholder {
+  color: color-mix(in oklab, var(--color-paper) 55%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cerulean);
+  outline-offset: 2px;
+}
+
+/* Dark map tiles get a slight blue tint so they sit inside the palette. */
+.leaflet-container {
+  background: var(--color-prussian);
+  font-family: var(--font-sans);
+}
+.leaflet-tile-pane {
+  filter: saturate(0.7) hue-rotate(-8deg);
+}
+.leaflet-control-attribution {
+  background: color-mix(in oklab, var(--color-prussian) 80%, transparent) !important;
+  color: color-mix(in oklab, var(--color-paper) 60%, transparent) !important;
+}
+.leaflet-control-attribution a {
+  color: var(--color-cerulean) !important;
+}
+
+/* Thin, quiet scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, var(--color-paper) 18%, transparent) transparent;
+}

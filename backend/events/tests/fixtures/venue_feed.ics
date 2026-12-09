@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example Theatre//Events//EN
+BEGIN:VEVENT
+UID:play-1@theatre.example
+DTSTART;TZID=America/New_York:20300129T193000
+DTEND;TZID=America/New_York:20300129T213000
+SUMMARY:Example Play
+URL:https://theatre.example/shows/example-play/
+CATEGORIES:Performance
+DESCRIPTION:An example production.
+END:VEVENT
+BEGIN:VEVENT
+UID:no-title@theatre.example
+DTSTART:20300130T000000Z
+END:VEVENT
+END:VCALENDAR

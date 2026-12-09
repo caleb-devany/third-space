@@ -1,0 +1,15 @@
+{"_embedded":{"events":[
+ {"id":"tm1","name":"Big Touring Act","url":"https://www.ticketmaster.com/event/tm1",
+  "dates":{"start":{"localDate":"2030-04-02","localTime":"19:30:00","dateTime":"2030-04-02T23:30:00Z"},"status":{"code":"onsale"}},
+  "classifications":[{"segment":{"name":"Music"},"genre":{"name":"Rock"}}],
+  "priceRanges":[{"type":"standard","currency":"USD","min":45.0,"max":125.0}],
+  "images":[{"ratio":"16_9","url":"https://img/small.jpg","width":640},{"ratio":"16_9","url":"https://img/big.jpg","width":1024},{"ratio":"4_3","url":"https://img/43.jpg","width":2000}],
+  "_embedded":{"venues":[{"id":"KovZ-test","name":"Test Arena","postalCode":"02114","city":{"name":"Boston"},"state":{"stateCode":"MA"},"address":{"line1":"100 Legends Way"},"location":{"latitude":"42.366","longitude":"-71.062"}}]}},
+ {"id":"tm2","name":"Comedian Live","url":"https://www.ticketmaster.com/event/tm2",
+  "dates":{"start":{"localDate":"2030-04-03","localTime":"20:00:00"},"status":{"code":"onsale"}},
+  "classifications":[{"segment":{"name":"Arts & Theatre"},"genre":{"name":"Comedy"}}],
+  "_embedded":{"venues":[{"id":"KovZ-test","name":"Test Arena","location":{"latitude":"42.366","longitude":"-71.062"}}]}},
+ {"id":"tm3","name":"Hockey Game","url":"https://www.ticketmaster.com/event/tm3",
+  "dates":{"start":{"localDate":"2030-04-04"}},
+  "classifications":[{"segment":{"name":"Sports"},"genre":{"name":"Hockey"}}]}
+]},"page":{"size":200,"totalElements":3,"totalPages":1,"number":0}}

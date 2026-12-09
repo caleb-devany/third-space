@@ -1,0 +1,2168 @@
+{
+ "_note": "Seed venue directory compiled 2026-12-08 from published Boston 'best of' roundups. verified=false on every row: confirm address and website before building a scraper. lat/lng are ZIP-code centroids until `python manage.py geocode_venues` refines them.",
+ "venues": [
+  {
+   "slug": "the-sinclair",
+   "name": "The Sinclair",
+   "categories": [
+    "live_music"
+   ],
+   "address": "52 Church St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://www.sinclaircambridge.com",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "paradise-rock-club",
+   "name": "Paradise Rock Club",
+   "categories": [
+    "live_music"
+   ],
+   "address": "967 Commonwealth Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.crossroadspresents.com/pages/paradise-rock-club",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "brighton-music-hall",
+   "name": "Brighton Music Hall",
+   "categories": [
+    "live_music"
+   ],
+   "address": "158 Brighton Ave",
+   "city": "Allston",
+   "state": "MA",
+   "zip": "02134",
+   "website": "https://www.crossroadspresents.com/pages/brighton-music-hall",
+   "lat": 42.3535,
+   "lng": -71.1329,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.8,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "roadrunner",
+   "name": "Roadrunner",
+   "categories": [
+    "live_music",
+    "social"
+   ],
+   "address": "89 Guest St",
+   "city": "Brighton",
+   "state": "MA",
+   "zip": "02135",
+   "website": "https://www.roadrunnerboston.com",
+   "lat": 42.3478,
+   "lng": -71.1566,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 5.1,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "royale",
+   "name": "Royale",
+   "categories": [
+    "live_music"
+   ],
+   "address": "279 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://royaleboston.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "big-night-live",
+   "name": "Big Night Live",
+   "categories": [
+    "live_music"
+   ],
+   "address": "110 Causeway St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02114",
+   "website": "https://bignightlive.com",
+   "lat": 42.3611,
+   "lng": -71.0682,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "house-of-blues-boston",
+   "name": "House of Blues Boston",
+   "categories": [
+    "live_music"
+   ],
+   "address": "15 Lansdowne St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.houseofblues.com/boston",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "mgm-music-hall-at-fenway",
+   "name": "MGM Music Hall at Fenway",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "2 Lansdowne St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.mgmmusichall.com",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "orpheum-theatre",
+   "name": "Orpheum Theatre",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "1 Hamilton Pl",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "website": "https://www.crossroadspresents.com/pages/orpheum-theatre",
+   "lat": 42.3576,
+   "lng": -71.0684,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "leader-bank-pavilion",
+   "name": "Leader Bank Pavilion",
+   "categories": [
+    "live_music"
+   ],
+   "address": "290 Northern Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02210",
+   "website": "https://www.leaderbankpavilion.com",
+   "lat": 42.3489,
+   "lng": -71.0465,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.0,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "the-middle-east-upstairs-downstairs-zuzu",
+   "name": "The Middle East (Upstairs / Downstairs / ZuZu)",
+   "categories": [
+    "live_music"
+   ],
+   "address": "472 Massachusetts Ave",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://www.mideastoffers.com",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "sonia",
+   "name": "Sonia",
+   "categories": [
+    "live_music"
+   ],
+   "address": "10 Brookline St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://www.soniacambridge.com",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "crystal-ballroom",
+   "name": "Crystal Ballroom",
+   "categories": [
+    "live_music"
+   ],
+   "address": "55 Davis Sq",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02144",
+   "website": "https://www.crystalballroomboston.com",
+   "lat": 42.4003,
+   "lng": -71.1221,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.3,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "club-passim",
+   "name": "Club Passim",
+   "categories": [
+    "live_music"
+   ],
+   "address": "47 Palmer St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://www.passim.org",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "the-cantab-lounge",
+   "name": "The Cantab Lounge",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "738 Massachusetts Ave",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://www.cantab-lounge.com",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "wally-s-cafe-jazz-club",
+   "name": "Wally's Cafe Jazz Club",
+   "categories": [
+    "live_music"
+   ],
+   "address": "427 Massachusetts Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02118",
+   "website": "https://www.wallyscafe.com",
+   "lat": 42.3362,
+   "lng": -71.0729,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.8,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "scullers-jazz-club",
+   "name": "Scullers Jazz Club",
+   "categories": [
+    "live_music"
+   ],
+   "address": "400 Soldiers Field Rd",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02134",
+   "website": "https://www.scullersjazz.com",
+   "lat": 42.3535,
+   "lng": -71.1329,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.8,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "the-red-room-cafe-939-berklee",
+   "name": "The Red Room @ Cafe 939 (Berklee)",
+   "categories": [
+    "live_music"
+   ],
+   "address": "939 Boylston St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://www.berklee.edu/events",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "berklee-performance-center",
+   "name": "Berklee Performance Center",
+   "categories": [
+    "live_music"
+   ],
+   "address": "136 Massachusetts Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://www.berklee.edu/bpc",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "symphony-hall",
+   "name": "Symphony Hall",
+   "categories": [
+    "live_music"
+   ],
+   "address": "301 Massachusetts Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://www.bso.org",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "nec-jordan-hall",
+   "name": "NEC Jordan Hall",
+   "categories": [
+    "live_music"
+   ],
+   "address": "30 Gainsborough St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://necmusic.edu/concerts",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "city-winery-boston",
+   "name": "City Winery Boston",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "80 Beverly St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02114",
+   "website": "https://citywinery.com/boston",
+   "lat": 42.3611,
+   "lng": -71.0682,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "the-rockwell",
+   "name": "The Rockwell",
+   "categories": [
+    "live_music",
+    "standup",
+    "play"
+   ],
+   "address": "255 Elm St",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02144",
+   "website": "https://therockwell.org",
+   "lat": 42.4003,
+   "lng": -71.1221,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.3,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "toad",
+   "name": "Toad",
+   "categories": [
+    "live_music"
+   ],
+   "address": "1912 Massachusetts Ave",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02140",
+   "website": "https://www.toadcambridge.com",
+   "lat": 42.3932,
+   "lng": -71.1338,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "atwood-s-tavern",
+   "name": "Atwood's Tavern",
+   "categories": [
+    "live_music"
+   ],
+   "address": "877 Cambridge St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02141",
+   "website": "https://www.atwoodstavern.com",
+   "lat": 42.3687,
+   "lng": -71.0836,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-burren",
+   "name": "The Burren",
+   "categories": [
+    "live_music",
+    "standup",
+    "social"
+   ],
+   "address": "247 Elm St",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02144",
+   "website": "https://www.burren.com",
+   "lat": 42.4003,
+   "lng": -71.1221,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.3,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "midway-cafe",
+   "name": "Midway Cafe",
+   "categories": [
+    "live_music",
+    "social"
+   ],
+   "address": "3496 Washington St",
+   "city": "Jamaica Plain",
+   "state": "MA",
+   "zip": "02130",
+   "website": "https://www.midwaycafe.com",
+   "lat": 42.3126,
+   "lng": -71.1115,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.2,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "o-brien-s-pub",
+   "name": "O'Brien's Pub",
+   "categories": [
+    "live_music"
+   ],
+   "address": "3 Harvard Ave",
+   "city": "Allston",
+   "state": "MA",
+   "zip": "02134",
+   "website": "https://www.obrienspubboston.com",
+   "lat": 42.3535,
+   "lng": -71.1329,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.8,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "agganis-arena",
+   "name": "Agganis Arena",
+   "categories": [
+    "live_music"
+   ],
+   "address": "925 Commonwealth Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.agganisarena.com",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "td-garden",
+   "name": "TD Garden",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "100 Legends Way",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02114",
+   "website": "https://www.tdgarden.com",
+   "lat": 42.3611,
+   "lng": -71.0682,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "chevalier-theatre",
+   "name": "Chevalier Theatre",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "30 Forest St",
+   "city": "Medford",
+   "state": "MA",
+   "zip": "02155",
+   "website": "https://www.chevaliertheatre.com",
+   "lat": 42.4173,
+   "lng": -71.1087,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.7,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "the-cabot",
+   "name": "The Cabot",
+   "categories": [
+    "live_music",
+    "movie",
+    "standup"
+   ],
+   "address": "286 Cabot St",
+   "city": "Beverly",
+   "state": "MA",
+   "zip": "01915",
+   "website": "https://thecabot.org",
+   "lat": 42.5608,
+   "lng": -70.8759,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 16.7,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "lowell-memorial-auditorium",
+   "name": "Lowell Memorial Auditorium",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "50 E Merrimack St",
+   "city": "Lowell",
+   "state": "MA",
+   "zip": "01852",
+   "website": "https://www.lowellauditorium.com",
+   "lat": 42.6344,
+   "lng": -71.2983,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 22.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-palladium",
+   "name": "The Palladium",
+   "categories": [
+    "live_music"
+   ],
+   "address": "261 Main St",
+   "city": "Worcester",
+   "state": "MA",
+   "zip": "01608",
+   "website": "https://www.thepalladium.net",
+   "lat": 42.2624,
+   "lng": -71.8003,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 38.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-hanover-theatre",
+   "name": "The Hanover Theatre",
+   "categories": [
+    "live_music",
+    "play",
+    "standup"
+   ],
+   "address": "2 Southbridge St",
+   "city": "Worcester",
+   "state": "MA",
+   "zip": "01608",
+   "website": "https://thehanovertheatre.org",
+   "lat": 42.2624,
+   "lng": -71.8003,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 38.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "narrows-center-for-the-arts",
+   "name": "Narrows Center for the Arts",
+   "categories": [
+    "live_music"
+   ],
+   "address": "16 Anawan St",
+   "city": "Fall River",
+   "state": "MA",
+   "zip": "02721",
+   "website": "https://www.narrowscenter.org",
+   "lat": 41.6883,
+   "lng": -71.1574,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 46.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "xfinity-center",
+   "name": "Xfinity Center",
+   "categories": [
+    "live_music"
+   ],
+   "address": "885 S Main St",
+   "city": "Mansfield",
+   "state": "MA",
+   "zip": "02048",
+   "website": "https://www.livenation.com/venue/KovZpZAEkkIA/xfinity-center-events",
+   "lat": 42.0212,
+   "lng": -71.2178,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 24.8,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "tupelo-music-hall",
+   "name": "Tupelo Music Hall",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "10 A St",
+   "city": "Derry",
+   "state": "NH",
+   "zip": "03038",
+   "website": "https://www.tupelohall.com",
+   "lat": 42.8874,
+   "lng": -71.302,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 38.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "south-shore-music-circus",
+   "name": "South Shore Music Circus",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "130 Sohier St",
+   "city": "Cohasset",
+   "state": "MA",
+   "zip": "02025",
+   "website": "https://www.themusiccircus.org",
+   "lat": 42.2395,
+   "lng": -70.8128,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 15.1,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "groton-hill-music-center",
+   "name": "Groton Hill Music Center",
+   "categories": [
+    "live_music"
+   ],
+   "address": "122 Old Ayer Rd",
+   "city": "Groton",
+   "state": "MA",
+   "zip": "01450",
+   "website": "https://www.grotonhill.org",
+   "lat": 42.6124,
+   "lng": -71.5584,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 30.8,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "blue-ocean-music-hall",
+   "name": "Blue Ocean Music Hall",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "4 Oceanfront N",
+   "city": "Salisbury",
+   "state": "MA",
+   "zip": "01952",
+   "website": "https://www.blueoceanhall.com",
+   "lat": 42.8507,
+   "lng": -70.8588,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 35.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "hampton-beach-casino-ballroom",
+   "name": "Hampton Beach Casino Ballroom",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "169 Ocean Blvd",
+   "city": "Hampton",
+   "state": "NH",
+   "zip": "03842",
+   "website": "https://www.casinoballroom.com",
+   "lat": 42.9359,
+   "lng": -70.8243,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 41.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-lilypad",
+   "name": "The Lilypad",
+   "categories": [
+    "live_music",
+    "standup"
+   ],
+   "address": "1353 Cambridge St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://www.lilypadinman.com",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "laugh-boston",
+   "name": "Laugh Boston",
+   "categories": [
+    "standup"
+   ],
+   "address": "425 Summer St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02210",
+   "website": "https://www.laughboston.com",
+   "lat": 42.3489,
+   "lng": -71.0465,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.0,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "the-wilbur",
+   "name": "The Wilbur",
+   "categories": [
+    "standup",
+    "live_music"
+   ],
+   "address": "246 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.thewilbur.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "nick-s-comedy-stop",
+   "name": "Nick's Comedy Stop",
+   "categories": [
+    "standup"
+   ],
+   "address": "100 Warrenton St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.nickscomedystop.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "improv-asylum",
+   "name": "Improv Asylum",
+   "categories": [
+    "standup"
+   ],
+   "address": "216 Hanover St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02113",
+   "website": "https://www.improvasylum.com",
+   "lat": 42.3657,
+   "lng": -71.056,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.4,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "improvboston",
+   "name": "ImprovBoston",
+   "categories": [
+    "standup"
+   ],
+   "address": "1253 Cambridge St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://improvboston.com",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "the-comedy-studio",
+   "name": "The Comedy Studio",
+   "categories": [
+    "standup"
+   ],
+   "address": "1 Bow Market Way",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02143",
+   "website": "https://www.thecomedystudio.com",
+   "lat": 42.3829,
+   "lng": -71.1028,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.7,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "dick-s-beantown-comedy-vault",
+   "name": "Dick's Beantown Comedy Vault",
+   "categories": [
+    "standup"
+   ],
+   "address": "124 Boylston St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.dickdoherty.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "giggles-comedy-club",
+   "name": "Giggles Comedy Club",
+   "categories": [
+    "standup"
+   ],
+   "address": "517 Broadway",
+   "city": "Saugus",
+   "state": "MA",
+   "zip": "01906",
+   "website": "https://www.gigglescomedyclub.com",
+   "lat": 42.4633,
+   "lng": -71.0111,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 7.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "off-cabot-comedy-events",
+   "name": "Off Cabot Comedy & Events",
+   "categories": [
+    "standup",
+    "live_music"
+   ],
+   "address": "9 Wallis St",
+   "city": "Beverly",
+   "state": "MA",
+   "zip": "01915",
+   "website": "https://www.offcabot.org",
+   "lat": 42.5608,
+   "lng": -70.8759,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 16.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "coolidge-corner-theatre",
+   "name": "Coolidge Corner Theatre",
+   "categories": [
+    "movie"
+   ],
+   "address": "290 Harvard St",
+   "city": "Brookline",
+   "state": "MA",
+   "zip": "02446",
+   "website": "https://coolidge.org",
+   "lat": 42.3431,
+   "lng": -71.123,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.5,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "brattle-theatre",
+   "name": "Brattle Theatre",
+   "categories": [
+    "movie"
+   ],
+   "address": "40 Brattle St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://www.brattlefilm.org",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "somerville-theatre",
+   "name": "Somerville Theatre",
+   "categories": [
+    "movie",
+    "live_music"
+   ],
+   "address": "55 Davis Sq",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02144",
+   "website": "https://www.somervilletheatre.com",
+   "lat": 42.4003,
+   "lng": -71.1221,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.3,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "capitol-theatre",
+   "name": "Capitol Theatre",
+   "categories": [
+    "movie"
+   ],
+   "address": "204 Massachusetts Ave",
+   "city": "Arlington",
+   "state": "MA",
+   "zip": "02474",
+   "website": "https://www.somervilletheatre.com/capitol-theatre",
+   "lat": 42.4202,
+   "lng": -71.1565,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 6.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "landmark-kendall-square-cinema",
+   "name": "Landmark Kendall Square Cinema",
+   "categories": [
+    "movie"
+   ],
+   "address": "355 Binney St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02142",
+   "website": "https://www.landmarktheatres.com/boston/kendall-square-cinema",
+   "lat": 42.362,
+   "lng": -71.083,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "alamo-drafthouse-seaport",
+   "name": "Alamo Drafthouse Seaport",
+   "categories": [
+    "movie"
+   ],
+   "address": "60 Seaport Blvd",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02210",
+   "website": "https://drafthouse.com/boston",
+   "lat": 42.3489,
+   "lng": -71.0465,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.0,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "amc-boston-common-19",
+   "name": "AMC Boston Common 19",
+   "categories": [
+    "movie"
+   ],
+   "address": "175 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02111",
+   "website": "https://www.amctheatres.com",
+   "lat": 42.3503,
+   "lng": -71.0629,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "regal-fenway",
+   "name": "Regal Fenway",
+   "categories": [
+    "movie"
+   ],
+   "address": "201 Brookline Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.regmovies.com",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "amc-assembly-row-12",
+   "name": "AMC Assembly Row 12",
+   "categories": [
+    "movie"
+   ],
+   "address": "395 Artisan Way",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02145",
+   "website": "https://www.amctheatres.com",
+   "lat": 42.3907,
+   "lng": -71.0929,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "apple-cinemas-cambridge",
+   "name": "Apple Cinemas Cambridge",
+   "categories": [
+    "movie"
+   ],
+   "address": "168 Alewife Brook Pkwy",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://applecinemas.com",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "showcase-cinema-de-lux-legacy-place",
+   "name": "Showcase Cinema de Lux Legacy Place",
+   "categories": [
+    "movie"
+   ],
+   "address": "950 Providence Hwy",
+   "city": "Dedham",
+   "state": "MA",
+   "zip": "02026",
+   "website": "https://www.showcasecinemas.com",
+   "lat": 42.2437,
+   "lng": -71.1637,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 9.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "dedham-community-theatre",
+   "name": "Dedham Community Theatre",
+   "categories": [
+    "movie"
+   ],
+   "address": "580 High St",
+   "city": "Dedham",
+   "state": "MA",
+   "zip": "02026",
+   "website": "https://www.dedhamcommunitytheatre.com",
+   "lat": 42.2437,
+   "lng": -71.1637,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 9.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "west-newton-cinema",
+   "name": "West Newton Cinema",
+   "categories": [
+    "movie"
+   ],
+   "address": "1296 Washington St",
+   "city": "West Newton",
+   "state": "MA",
+   "zip": "02465",
+   "website": "https://www.westnewtoncinema.com",
+   "lat": 42.3492,
+   "lng": -71.2267,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 8.6,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "belmont-world-film-studio-cinema",
+   "name": "Belmont World Film / Studio Cinema",
+   "categories": [
+    "movie"
+   ],
+   "address": "376 Trapelo Rd",
+   "city": "Belmont",
+   "state": "MA",
+   "zip": "02478",
+   "website": "https://www.studiocinema.com",
+   "lat": 42.3959,
+   "lng": -71.1787,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 6.6,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "lexington-venue",
+   "name": "Lexington Venue",
+   "categories": [
+    "movie"
+   ],
+   "address": "1794 Massachusetts Ave",
+   "city": "Lexington",
+   "state": "MA",
+   "zip": "02420",
+   "website": "https://www.lexingtonvenue.com",
+   "lat": 42.4563,
+   "lng": -71.2167,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 10.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "harvard-film-archive",
+   "name": "Harvard Film Archive",
+   "categories": [
+    "movie"
+   ],
+   "address": "24 Quincy St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://harvardfilmarchive.org",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "mfa-boston-film-program",
+   "name": "MFA Boston Film Program",
+   "categories": [
+    "movie"
+   ],
+   "address": "465 Huntington Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://www.mfa.org/programs/film",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "cinemasalem",
+   "name": "CinemaSalem",
+   "categories": [
+    "movie"
+   ],
+   "address": "1 E India Sq",
+   "city": "Salem",
+   "state": "MA",
+   "zip": "01970",
+   "website": "https://www.cinemasalem.com",
+   "lat": 42.5151,
+   "lng": -70.9003,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 13.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "loring-hall-cinema",
+   "name": "Loring Hall Cinema",
+   "categories": [
+    "movie"
+   ],
+   "address": "65 Main St",
+   "city": "Hingham",
+   "state": "MA",
+   "zip": "02043",
+   "website": "https://www.loringhall.com",
+   "lat": 42.2245,
+   "lng": -70.8911,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 12.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-luna-theater",
+   "name": "The Luna Theater",
+   "categories": [
+    "movie"
+   ],
+   "address": "250 Jackson St",
+   "city": "Lowell",
+   "state": "MA",
+   "zip": "01852",
+   "website": "https://www.lunatheater.com",
+   "lat": 42.6344,
+   "lng": -71.2983,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 22.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "citizens-bank-opera-house",
+   "name": "Citizens Bank Opera House",
+   "categories": [
+    "play"
+   ],
+   "address": "539 Washington St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02111",
+   "website": "https://boston.broadway.com",
+   "lat": 42.3503,
+   "lng": -71.0629,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.7,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "emerson-colonial-theatre",
+   "name": "Emerson Colonial Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "106 Boylston St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.emersoncolonialtheatre.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "boch-center-wang-theatre",
+   "name": "Boch Center Wang Theatre",
+   "categories": [
+    "play",
+    "live_music",
+    "standup"
+   ],
+   "address": "270 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.bochcenter.org",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "boch-center-shubert-theatre",
+   "name": "Boch Center Shubert Theatre",
+   "categories": [
+    "play",
+    "standup"
+   ],
+   "address": "265 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.bochcenter.org",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "emerson-cutler-majestic-theatre",
+   "name": "Emerson Cutler Majestic Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "219 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://artsemerson.org",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "emerson-paramount-center-artsemerson",
+   "name": "Emerson Paramount Center (ArtsEmerson)",
+   "categories": [
+    "play",
+    "movie"
+   ],
+   "address": "559 Washington St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02111",
+   "website": "https://artsemerson.org",
+   "lat": 42.3503,
+   "lng": -71.0629,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.7,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "huntington-theatre",
+   "name": "Huntington Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "264 Huntington Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://www.huntingtontheatre.org",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "calderwood-pavilion-at-the-bca-speakeasy-stage-company-one",
+   "name": "Calderwood Pavilion at the BCA (SpeakEasy Stage, Company One)",
+   "categories": [
+    "play"
+   ],
+   "address": "527 Tremont St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.speakeasystage.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "lyric-stage-boston",
+   "name": "Lyric Stage Boston",
+   "categories": [
+    "play"
+   ],
+   "address": "140 Clarendon St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.lyricstage.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "american-repertory-theater-loeb-drama-center",
+   "name": "American Repertory Theater (Loeb Drama Center)",
+   "categories": [
+    "play"
+   ],
+   "address": "64 Brattle St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://americanrepertorytheater.org",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "central-square-theater",
+   "name": "Central Square Theater",
+   "categories": [
+    "play"
+   ],
+   "address": "450 Massachusetts Ave",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://www.centralsquaretheater.org",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "boston-playwrights-theatre",
+   "name": "Boston Playwrights' Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "949 Commonwealth Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.bu.edu/bpt",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "wheelock-family-theatre",
+   "name": "Wheelock Family Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "200 Riverway",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.bu.edu/wheelockfamilytheatre",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "sanders-theatre",
+   "name": "Sanders Theatre",
+   "categories": [
+    "play",
+    "live_music"
+   ],
+   "address": "45 Quincy St",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02138",
+   "website": "https://memhall.fas.harvard.edu",
+   "lat": 42.377,
+   "lng": -71.1256,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-footlight-club",
+   "name": "The Footlight Club",
+   "categories": [
+    "play"
+   ],
+   "address": "7A Eliot St",
+   "city": "Jamaica Plain",
+   "state": "MA",
+   "zip": "02130",
+   "website": "https://www.footlight.org",
+   "lat": 42.3126,
+   "lng": -71.1115,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.2,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "greater-boston-stage-company",
+   "name": "Greater Boston Stage Company",
+   "categories": [
+    "play"
+   ],
+   "address": "395 Main St",
+   "city": "Stoneham",
+   "state": "MA",
+   "zip": "02180",
+   "website": "https://www.greaterbostonstage.org",
+   "lat": 42.4828,
+   "lng": -71.0978,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 8.7,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "reagle-music-theatre",
+   "name": "Reagle Music Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "617 Lexington St",
+   "city": "Waltham",
+   "state": "MA",
+   "zip": "02452",
+   "website": "https://www.reaglemusictheatre.org",
+   "lat": 42.3943,
+   "lng": -71.218,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 8.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-umbrella-arts-center",
+   "name": "The Umbrella Arts Center",
+   "categories": [
+    "play"
+   ],
+   "address": "40 Stow St",
+   "city": "Concord",
+   "state": "MA",
+   "zip": "01742",
+   "website": "https://www.theumbrellaarts.org",
+   "lat": 42.4567,
+   "lng": -71.3747,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 17.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "north-shore-music-theatre",
+   "name": "North Shore Music Theatre",
+   "categories": [
+    "play",
+    "live_music"
+   ],
+   "address": "54 Dunham Rd",
+   "city": "Beverly",
+   "state": "MA",
+   "zip": "01915",
+   "website": "https://www.nsmt.org",
+   "lat": 42.5608,
+   "lng": -70.8759,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 16.7,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "gloucester-stage-company",
+   "name": "Gloucester Stage Company",
+   "categories": [
+    "play"
+   ],
+   "address": "267 E Main St",
+   "city": "Gloucester",
+   "state": "MA",
+   "zip": "01930",
+   "website": "https://www.gloucesterstage.com",
+   "lat": 42.6208,
+   "lng": -70.6721,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 26.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "merrimack-repertory-theatre",
+   "name": "Merrimack Repertory Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "50 E Merrimack St",
+   "city": "Lowell",
+   "state": "MA",
+   "zip": "01852",
+   "website": "https://www.mrt.org",
+   "lat": 42.6344,
+   "lng": -71.2983,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 22.5,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "spire-center-for-performing-arts",
+   "name": "Spire Center for Performing Arts",
+   "categories": [
+    "play",
+    "live_music"
+   ],
+   "address": "25 Court St",
+   "city": "Plymouth",
+   "state": "MA",
+   "zip": "02360",
+   "website": "https://www.spirecenter.org",
+   "lat": 41.9104,
+   "lng": -70.642,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 37.7,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "trinity-repertory-company",
+   "name": "Trinity Repertory Company",
+   "categories": [
+    "play"
+   ],
+   "address": "201 Washington St",
+   "city": "Providence",
+   "state": "RI",
+   "zip": "02903",
+   "website": "https://www.trinityrep.com",
+   "lat": 41.82,
+   "lng": -71.4158,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 41.6,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "providence-performing-arts-center",
+   "name": "Providence Performing Arts Center",
+   "categories": [
+    "play",
+    "live_music"
+   ],
+   "address": "220 Weybosset St",
+   "city": "Providence",
+   "state": "RI",
+   "zip": "02903",
+   "website": "https://www.ppacri.org",
+   "lat": 41.82,
+   "lng": -71.4158,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 41.6,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "palace-theatre",
+   "name": "Palace Theatre",
+   "categories": [
+    "play"
+   ],
+   "address": "80 Hanover St",
+   "city": "Manchester",
+   "state": "NH",
+   "zip": "03101",
+   "website": "https://www.palacetheatre.org",
+   "lat": 42.9929,
+   "lng": -71.4633,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 48.3,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-brighton-bazaar-brighton-elks-lodge",
+   "name": "The Brighton Bazaar @ Brighton Elks Lodge",
+   "categories": [
+    "social"
+   ],
+   "address": "326 Washington St",
+   "city": "Brighton",
+   "state": "MA",
+   "zip": "02135",
+   "website": "https://www.thebostoncalendar.com/events?q=brighton+bazaar",
+   "lat": 42.3478,
+   "lng": -71.1566,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 5.1,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "the-charles-river-speedway",
+   "name": "The Charles River Speedway",
+   "categories": [
+    "social",
+    "live_music"
+   ],
+   "address": "525 Western Ave",
+   "city": "Brighton",
+   "state": "MA",
+   "zip": "02135",
+   "website": "https://www.charlesriverspeedway.com",
+   "lat": 42.3478,
+   "lng": -71.1566,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 5.1,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "bow-market",
+   "name": "Bow Market",
+   "categories": [
+    "social"
+   ],
+   "address": "1 Bow Market Way",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02143",
+   "website": "https://www.bowmarketsomerville.com",
+   "lat": 42.3829,
+   "lng": -71.1028,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.7,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "aeronaut-brewing-co",
+   "name": "Aeronaut Brewing Co.",
+   "categories": [
+    "social",
+    "live_music"
+   ],
+   "address": "14 Tyler St",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02143",
+   "website": "https://www.aeronautbrewing.com",
+   "lat": 42.3829,
+   "lng": -71.1028,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.7,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "remnant-brewing",
+   "name": "Remnant Brewing",
+   "categories": [
+    "social"
+   ],
+   "address": "2 Bow Market Way",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02143",
+   "website": "https://www.remnantbrewing.com",
+   "lat": 42.3829,
+   "lng": -71.1028,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.7,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "lamplighter-brewing-co",
+   "name": "Lamplighter Brewing Co.",
+   "categories": [
+    "social"
+   ],
+   "address": "284 Broadway",
+   "city": "Cambridge",
+   "state": "MA",
+   "zip": "02139",
+   "website": "https://www.lamplighterbrewing.com",
+   "lat": 42.3647,
+   "lng": -71.1042,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.3,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "night-shift-brewing",
+   "name": "Night Shift Brewing",
+   "categories": [
+    "social"
+   ],
+   "address": "87 Santilli Hwy",
+   "city": "Everett",
+   "state": "MA",
+   "zip": "02149",
+   "website": "https://nightshiftbrewing.com",
+   "lat": 42.4112,
+   "lng": -71.0514,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.6,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "samuel-adams-downtown-boston-taproom",
+   "name": "Samuel Adams Downtown Boston Taproom",
+   "categories": [
+    "social"
+   ],
+   "address": "60 State St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02109",
+   "website": "https://www.samueladams.com",
+   "lat": 42.36,
+   "lng": -71.0545,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.2,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "kings-dining-entertainment-back-bay",
+   "name": "Kings Dining & Entertainment (Back Bay)",
+   "categories": [
+    "social"
+   ],
+   "address": "50 Dalton St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02115",
+   "website": "https://www.kings-de.com",
+   "lat": 42.3427,
+   "lng": -71.0922,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.1,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "the-blarney-stone",
+   "name": "The Blarney Stone",
+   "categories": [
+    "social"
+   ],
+   "address": "1505 Dorchester Ave",
+   "city": "Dorchester",
+   "state": "MA",
+   "zip": "02122",
+   "website": "https://www.blarneystoneboston.com",
+   "lat": 42.2973,
+   "lng": -71.0745,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 4.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "knight-moves-board-game-cafe",
+   "name": "Knight Moves Board Game Cafe",
+   "categories": [
+    "social"
+   ],
+   "address": "1402 Beacon St",
+   "city": "Brookline",
+   "state": "MA",
+   "zip": "02446",
+   "website": "https://www.knightmovescafe.com",
+   "lat": 42.3431,
+   "lng": -71.123,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 3.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "bit-bar",
+   "name": "Bit Bar",
+   "categories": [
+    "social"
+   ],
+   "address": "278 Derby St",
+   "city": "Salem",
+   "state": "MA",
+   "zip": "01970",
+   "website": "https://www.bitbarsalem.com",
+   "lat": 42.5151,
+   "lng": -70.9003,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 13.4,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "club-cafe",
+   "name": "Club Cafe",
+   "categories": [
+    "social"
+   ],
+   "address": "209 Columbus Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.clubcafe.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "jacques-cabaret",
+   "name": "Jacques Cabaret",
+   "categories": [
+    "social",
+    "standup"
+   ],
+   "address": "79 Broadway",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02116",
+   "website": "https://www.jacquescabaret.com",
+   "lat": 42.3492,
+   "lng": -71.0768,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.2,
+   "tier": 3,
+   "verified": false
+  },
+  {
+   "slug": "time-out-market-boston",
+   "name": "Time Out Market Boston",
+   "categories": [
+    "social"
+   ],
+   "address": "401 Park Dr",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02215",
+   "website": "https://www.timeoutmarket.com/boston",
+   "lat": 42.3471,
+   "lng": -71.1027,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.4,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "boston-public-market",
+   "name": "Boston Public Market",
+   "categories": [
+    "social"
+   ],
+   "address": "100 Hanover St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02108",
+   "website": "https://bostonpublicmarket.org",
+   "lat": 42.3576,
+   "lng": -71.0684,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.5,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "sowa-open-market",
+   "name": "SoWa Open Market",
+   "categories": [
+    "social"
+   ],
+   "address": "460 Harrison Ave",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02118",
+   "website": "https://www.sowaboston.com",
+   "lat": 42.3362,
+   "lng": -71.0729,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 1.8,
+   "tier": 1,
+   "verified": false
+  },
+  {
+   "slug": "faneuil-hall-marketplace",
+   "name": "Faneuil Hall Marketplace",
+   "categories": [
+    "social"
+   ],
+   "address": "1 S Market St",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02109",
+   "website": "https://faneuilhallmarketplace.com",
+   "lat": 42.36,
+   "lng": -71.0545,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.2,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "city-hall-plaza",
+   "name": "City Hall Plaza",
+   "categories": [
+    "social",
+    "live_music"
+   ],
+   "address": "1 City Hall Sq",
+   "city": "Boston",
+   "state": "MA",
+   "zip": "02201",
+   "website": "https://www.boston.gov/departments/city-hall-plaza",
+   "lat": 42.3584,
+   "lng": -71.0598,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 0.1,
+   "tier": 2,
+   "verified": false
+  },
+  {
+   "slug": "arts-at-the-armory",
+   "name": "Arts at the Armory",
+   "categories": [
+    "social",
+    "live_music",
+    "standup"
+   ],
+   "address": "191 Highland Ave",
+   "city": "Somerville",
+   "state": "MA",
+   "zip": "02143",
+   "website": "https://artsatthearmory.org",
+   "lat": 42.3829,
+   "lng": -71.1028,
+   "coords_precision": "zip_centroid",
+   "miles_from_downtown": 2.7,
+   "tier": 2,
+   "verified": false
+  }
+ ],
+ "aggregators": [
+  {
+   "key": "ticketmaster",
+   "name": "Ticketmaster Discovery API",
+   "type": "api",
+   "url": "https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/",
+   "covers": "Live Nation / Ticketmaster venues (House of Blues, MGM Music Hall, TD Garden, Leader Bank Pavilion, Xfinity Center, many theaters)",
+   "notes": "Free key. Default quota 5,000 calls/day. Query by latlong + radius=50 + unit=miles."
+  },
+  {
+   "key": "bostoncalendar",
+   "name": "The Boston Calendar",
+   "type": "html_jsonld",
+   "url": "https://www.thebostoncalendar.com",
+   "covers": "Markets, festivals, Brighton Bazaar, trivia, community and social events",
+   "notes": "Event pages expose schema.org Event data. Check robots.txt and terms before scraping."
+  }
+ ]
+}
