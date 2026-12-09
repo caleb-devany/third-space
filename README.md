@@ -9,7 +9,7 @@ calendar. Next.js web app, Expo (React Native) mobile app and a Django API with 
 
 ## Screenshots
 
-Real events scraped from Boston venues, December 9, 2026. More screenshots, including the
+Real events scraped from Boston venues. More screenshots, including the
 mobile app, are in [`demo/`](demo/).
 
 <img src="demo/screenshots/web-1-calendar-live.png" width="720" alt="December 2026 calendar with real events from Brattle Theatre, Laugh Boston and The Boston Calendar">
