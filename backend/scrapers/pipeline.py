@@ -98,7 +98,9 @@ def save_events(source: Source, raws: list[RawEvent], run: ScrapeRun) -> None:
             fingerprint=fingerprint(raw.title, venue.id, raw.starts_at),
             defaults=dict(
                 title=raw.title[:300], category=category, venue=venue, starts_at=raw.starts_at,
-                ends_at=raw.ends_at, price_min=raw.price_min, price_max=raw.price_max,
+                # Date-only end dates ("2026-12-11") parse as midnight, before an evening start.
+                ends_at=raw.ends_at if raw.ends_at and raw.ends_at > raw.starts_at else None,
+                price_min=raw.price_min, price_max=raw.price_max,
                 is_free=raw.is_free, currency=raw.currency or "USD", image_url=raw.image_url[:800],
                 short_description=raw.description[:500], source=source, source_url=raw.source_url[:800],
                 external_id=raw.external_id[:200], is_cancelled=raw.is_cancelled, is_demo=False,

@@ -153,6 +153,22 @@ def _clean_title(title: str) -> str:
     return _SHOWTIME_SUFFIX.sub("", title.strip()).strip()
 
 
+_DATE_ONLY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_LISTED_TIME = re.compile(r"\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m?\.?(?![a-z])", re.I)
+
+
+def _with_listed_time(item: dict, scope) -> dict:
+    """Listing pages often mark up only the date ("2026-12-09") and show the time as text
+    ("Wednesday, Dec 09, 2026 9:00a"). Borrow that time so the event doesn't land at midnight
+    and matches the timed copy from its detail page."""
+    start = item.get("startDate")
+    if isinstance(start, str) and _DATE_ONLY.match(start.strip()):
+        if m := _LISTED_TIME.search(scope.get_text(" ", strip=True)):
+            hour, minute, ampm = m.group(1), m.group(2) or "00", m.group(3).upper()
+            item = {**item, "startDate": f"{start.strip()} {hour}:{minute} {ampm}M"}
+    return item
+
+
 def _event_from_node(node: dict, page_url: str) -> RawEvent | None:
     types = _types(node)
     if not types & EVENT_TYPES or not node.get("name"):
@@ -192,7 +208,7 @@ def events_from_html(html: str, page_url: str) -> list[RawEvent]:
         nodes.extend(_iter_nodes(data))
     for scope in soup.find_all(attrs={"itemscope": True, "itemtype": True}):
         if scope.find_parent(attrs={"itemscope": True}) is None:  # top-level items only
-            nodes.append(_microdata_item(scope))
+            nodes.append(_with_listed_time(_microdata_item(scope), scope))
     return [ev for node in nodes if (ev := _event_from_node(node, page_url))]
 
 

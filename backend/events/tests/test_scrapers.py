@@ -57,6 +57,13 @@ class JsonLdTests(TestCase):
         self.assertEqual((ev.venue.name, ev.venue.city, ev.venue.zip), ("Example Pub", "Brighton", "02135"))
         self.assertEqual(categorize(title=ev.title, keywords=ev.keywords), "social")
 
+    def test_listing_item_borrows_time_from_text(self):
+        page = ('<li itemscope itemtype="https://schema.org/Event"><h3 itemprop="name">Fossil Talk</h3>'
+                '<p class="time">Wednesday, Dec 09, 2030 7:30p</p>'
+                '<meta itemprop="startDate" content="2030-12-09"></li>')
+        ev = events_from_html(page, "https://cal.example/events")[0]
+        self.assertEqual(ev.starts_at.isoformat(), "2030-12-09T19:30:00-05:00")
+
     def test_title_cleanup_and_local_time(self):
         page = ('<script type="application/ld+json">{"@type":"ScreeningEvent",'
                 '"name":"Twin Peaks (Part 15 &amp; 16) - 12/9/30 @ 8:00 pm",'
@@ -97,6 +104,16 @@ class ICalTests(TestCase):
         self.assertEqual(run.status, "ok", run.error_log)
         self.assertEqual(Venue.objects.count(), 1)
         self.assertEqual(set(Event.objects.values_list("venue__slug", flat=True)), {"club-passim"})
+
+    def test_end_before_start_is_dropped(self):
+        venue = Venue.objects.create(slug="club-passim", name="Club Passim", city="Cambridge",
+                                     lat=42.373, lng=-71.119, categories=["live_music"])
+        src = Source.objects.create(key="passim", name="Passim", kind="jsonld", url="https://x.example/", venue=venue)
+        page = ('<script type="application/ld+json">{"@type":"MusicEvent","name":"Show",'
+                '"startDate":"2030-12-11T19:00:00-05:00","endDate":"2030-12-11"}</script>')
+        with mock.patch("scrapers.adapters.jsonld.get_text", return_value=page):
+            run_source(src)
+        self.assertIsNone(Event.objects.get().ends_at)
 
 
 @override_settings(TICKETMASTER_API_KEY="test", SCRAPER_MIN_DELAY_S=0)
