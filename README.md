@@ -20,21 +20,6 @@ mobile app, are in [`demo/`](demo/).
 
 <sub>The mobile screenshot shows generated demo data; the others show live data.</sub>
 
-**Examples of live data** (one or two per category, from the API):
-
-| Category | Event | Venue | When | Price |
-|---|---|---|---|---|
-| Live music | Under the Covers | Club Passim, Cambridge | Fri Dec 11, 7:00 PM | |
-| Movies | Diner | Brattle Theatre, Cambridge | Fri Dec 11, 3:30 PM | $13.50 |
-| Movies | Uncut Gems | Brattle Theatre, Cambridge | Fri Dec 11, 9:30 PM | $13.50–$15.50 |
-| Plays | SuperSize: Little Bear Ridge Road Script Discussion | Calderwood Pavilion (SpeakEasy Stage), Boston | Tue Dec 15, 6:30 PM | |
-| Stand-up | Peter Liu | Laugh Boston, Boston | Thu Dec 10, 7:00 PM | $33 |
-| Stand-up | Jeff Dye | Laugh Boston, Boston | Fri Dec 11, 9:30 PM | $35 |
-| Social | #ShopAAPI 2026 Holiday Night Market | 75 Arlington St. Atrium, Boston | Wed Dec 9, 5:00 PM | |
-| Social | Wednesday Night Wine Flights | Tilde Cafe & Wine Bar, Cambridge | Wed Dec 9, 5:00 PM | |
-
-The same events in raw API format: [`demo/live-events-sample.json`](demo/live-events-sample.json).
-
 ## 1. Install these (once)
 
 | Tool | Why | Get it |
